@@ -1,0 +1,994 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Samuel Oates ePortfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Source+Serif+4:opsz,wght@8..60,600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a calm professional portfolio, read by an instructor and recruiters
+   IDEA a weekly leader page: red tab, serif headlines, panels on one baseline
+   PICTURE the contents panel of four projects, each a large panel with its skill
+   COLOUR white, ink #121212, red #e3120b accent, slate #2e6f8e, pale panels #e3ecf0; night #10191e
+   TYPE Source Serif 4 600 display + Inter text
+   LAYOUT sticky bar with name and wrapping nav; one page per section; phone stacks */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#10191e);--ink:light-dark(#121212,#eef2f4);--muted:light-dark(#4a5560,#a9b6bf);--red:light-dark(#c40f09,#ff6b62);--slate:light-dark(#2e6f8e,#8cc3dc);--panel:light-dark(#e3ecf0,#1b2a32);--rule:light-dark(#c9d4da,#2c3d46);--todo:light-dark(#fff6e0,#2e2714);--todoedge:light-dark(#b07a00,#e0b450)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:120px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Source Serif 4",Georgia,serif;font-weight:600;line-height:1.12;letter-spacing:-.01em;text-wrap:balance}
+a{color:var(--slate);text-underline-offset:3px}
+a:focus-visible,button:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+img{max-width:100%;height:auto}
+.wrap{max-width:1100px;margin:0 auto;padding:0 max(5vw,16px)}
+.skip{position:absolute;left:-999px}.skip:focus{left:16px;top:8px;background:var(--bg);padding:8px 12px;z-index:9}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<style>
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--rule)}
+.bar .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:6px 20px;padding-block:10px}
+.brand{display:flex;align-items:center;gap:10px;font-family:"Source Serif 4",Georgia,serif;font-size:20px;font-weight:600;color:var(--ink);text-decoration:none}
+.tab{display:inline-block;width:14px;height:26px;background:var(--red)}
+header nav ul{display:flex;flex-wrap:wrap;gap:2px 4px;list-style:none;margin:0;padding:0}
+header nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 10px;color:var(--ink);text-decoration:none;font-size:15px;border-bottom:3px solid transparent}
+header nav a:hover{border-bottom-color:var(--rule)}
+header nav a[aria-current=page]{border-bottom-color:var(--red);font-weight:600}
+@media(max-width:600px){.bar{position:static}header nav a{padding:0 7px;font-size:14px}}
+</style>
+<header class="bar">
+<div class="wrap">
+<a class="brand" href="#home"><span class="tab" aria-hidden="true"></span>Samuel Oates</a>
+<nav aria-label="Portfolio sections"><ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#ethics-white-paper">Ethics White Paper</a></li>
+<li><a href="#technical-documentation">Technical Documentation</a></li>
+<li><a href="#usability-report">Usability Report</a></li>
+<li><a href="#professional-communication">Professional Communication</a></li>
+<li><a href="#final-reflection">Final Reflection</a></li>
+</ul></nav>
+</div>
+</header>
+
+<style>
+main section.page{padding-block:clamp(28px,5vw,56px) 64px}
+.js main section.page{display:none}
+.js main section.page.on{display:block}
+.page h1:focus{outline:none}
+.page>.wrap>h1{font-size:clamp(32px,5vw,48px);margin:0 0 12px}
+.lede{font-size:19px;color:var(--muted);max-width:62ch;margin:0 0 28px}
+.prose{max-width:70ch;overflow-wrap:anywhere}
+.prose h3{font-size:26px;margin:40px 0 10px}
+.prose h4{font-family:Inter,sans-serif;font-size:18px;font-weight:700;margin:28px 0 6px}
+.prose p.ref{font-size:15px;padding-left:2.2em;text-indent:-2.2em;overflow-wrap:anywhere}
+.scroll{overflow-x:auto;margin:16px 0}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{border-bottom:1px solid var(--rule);padding:8px 10px;text-align:left;vertical-align:top}
+th{background:var(--panel)}
+code{font-size:.92em;background:var(--panel);padding:1px 5px;border-radius:3px;overflow-wrap:anywhere}
+pre{overflow-x:auto;background:var(--panel);padding:12px}
+blockquote{margin:16px 0;padding:10px 16px;border-left:4px solid var(--slate);background:var(--panel)}
+.todo{border:2px dashed var(--todoedge);background:var(--todo);padding:16px 20px;margin:0 0 28px;max-width:70ch}
+.todo strong.flag{display:block;color:var(--todoedge);font-size:14px;margin-bottom:6px}
+.todo ul{margin:6px 0 0;padding-left:20px}.todo li{margin:4px 0}
+.ctx{max-width:70ch;margin:0 0 36px}
+.ctx h2{font-size:28px;margin:0 0 12px}
+.ctx dl{margin:0}.ctx dt{font-weight:700;margin-top:14px}.ctx dd{margin:2px 0 0}
+.artifact-head{border-top:4px solid var(--ink);padding-top:14px;margin-top:8px;max-width:70ch}
+.artifact-head h2{font-size:30px;margin:0 0 4px}
+.artifact-head p{margin:0;color:var(--muted);font-size:15px}
+.badge{display:inline-block;background:var(--red);color:#fff;font-size:13px;font-weight:700;padding:3px 9px;border-radius:2px;margin-bottom:10px}
+</style>
+<main id="main">
+
+<style>
+.home-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(24px,4vw,56px);align-items:start}
+.home-grid h1{font-size:clamp(36px,5.5vw,52px);margin:0 0 14px}
+.contents{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.contents a{display:flex;flex-direction:column;gap:6px;min-height:150px;padding:18px;background:var(--panel);color:var(--ink);text-decoration:none;border-top:4px solid var(--slate)}
+.contents a:hover{border-top-color:var(--red)}
+.contents .n{font-size:14px;color:var(--muted)}
+.contents .t{font-family:"Source Serif 4",Georgia,serif;font-size:22px;font-weight:600;line-height:1.15}
+.contents .s{font-size:15px;color:var(--muted);margin-top:auto}
+.contents a.wide{grid-column:1/-1;min-height:0;border-top-color:var(--red)}
+@media(max-width:760px){.home-grid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:420px){.contents{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="page" id="home" aria-labelledby="home-h">
+<div class="wrap home-grid">
+<div>
+<h1 id="home-h">Samuel Oates</h1>
+<p class="lede">Computer Science student, cybersecurity minor, Appalachian State University</p>
+<div class="todo"><strong class="flag">Write in your own words: Home introduction (about 100 words)</strong>
+<ul>
+<li>One or two sentences: who you are (CS major, cybersecurity minor, App State, graduating December 2027).</li>
+<li>Your area of interest: network and cloud security, FinTech.</li>
+<li>Two to four sentences on what the portfolio contains: four projects from your technical writing course (a white paper on ransomware payments, a Wireshark guide, a usability study of the SPOT bus app, and an internship application package) plus a final reflection.</li>
+</ul></div>
+</div>
+<nav class="contents" aria-label="Major projects">
+<a href="#ethics-white-paper"><span class="n">Project 1</span><span class="t">Ransom Response</span><span class="s">Technical ethics white paper for security leaders</span></a>
+<a href="#technical-documentation"><span class="n">Project 2 · Revised artifact</span><span class="t">Seeing HTTP vs. HTTPS with Wireshark</span><span class="s">Step-by-step guide, rebuilt after a user test</span></a>
+<a href="#usability-report"><span class="n">Project 3 · Team project</span><span class="t">SPOT App Usability Study</span><span class="s">Usability testing and recommendations for Boone's bus app</span></a>
+<a href="#professional-communication"><span class="n">Project 4</span><span class="t">Professional Communication Package</span><span class="s">Résumé, application message, project spotlight, and job talk</span></a>
+<a class="wide" href="#final-reflection"><span class="t">Final Reflection</span><span class="s">How my approach to technical communication changed this semester</span></a>
+</nav>
+</div>
+</section>
+
+<section class="page" id="about" aria-labelledby="about-h">
+<div class="wrap">
+<h1 id="about-h">About</h1>
+<p class="lede">Professional profile</p>
+<div class="todo"><strong class="flag">Write in your own words: Professional profile (about 150 to 200 words)</strong>
+<ul>
+<li>Major and focus: B.S. in Computer Science with a cybersecurity minor at App State, expected December 2027.</li>
+<li>Technical interests: network security, cloud security, financial technology.</li>
+<li>Skills you're building, each tied to something you did: Wireshark and packet analysis (Project 2), SQL and MySQL (led the lemonade stand database team), Java, R for statistics, Linux command line.</li>
+<li>Upcoming: Ethical Hacking and Cyber Forensics electives.</li>
+<li>Career goal: a security internship, such as Capital One's Cyber Security Internship. Mention your interest in working in Europe only if you want it public.</li>
+<li>Optional: your apartment job (grounds, cleaning, pool maintenance, CPO certification) as evidence of reliability and troubleshooting.</li>
+</ul></div>
+</div>
+</section>
+
+<section class="page" id="ethics-white-paper" aria-labelledby="eth-h">
+<div class="wrap">
+<h1 id="eth-h">Ethics White Paper</h1>
+<p class="lede">Project 1: Technical Ethics White Paper</p>
+<div class="ctx"><h2>Context statement</h2>
+<div class="todo"><strong class="flag">Write in your own words: about 150 to 250 words, using these six headings</strong>
+<ul>
+<li><b>What it is:</b> a white paper arguing that paying a ransom should be a last resort, with IEEE-style citations to CISA, the FBI, NIST SP 1800-11, and the Treasury's OFAC advisory.</li>
+<li><b>Purpose:</b> help organizations decide before an attack, so payment is never the default; recommends an incident response policy, tested offline backups, isolation, reporting, and a recovery assessment before payment is considered.</li>
+<li><b>Audience:</b> Chief Information Security Officers, with security analysts as secondary readers.</li>
+<li><b>Your role:</b> individual project. You researched, wrote, and cited it yourself.</li>
+<li><b>Skills:</b> research with government sources, audience analysis, ethical argument, weighing counterarguments (paying to reduce downtime), recommendations.</li>
+<li><b>Revision:</b> say what you changed for the portfolio. If nothing, one honest line works, such as "presented as submitted; the paper's long paragraphs are the first thing I would break up with headings."</li>
+</ul></div></div>
+<div class="artifact-head"><h2>Ransom Response: How Organizations Should Treat Paying Ransoms as a Last Resort</h2><p>White paper · Samuel Oates</p></div>
+<div class="prose"><p>A problem many companies and organizations are facing in today’s tech world is the issue of ransomware attacks and extortion. The decision to be made is whether to pay an attack actor to restore access to data or systems. To pay an attack actor in hopes to prevent release of compromised data is a dangerous game to play. Ransomware today is often carried out by attackers gaining access to a company&#x27;s data or systems then extorting them to have them reinstated. These attacks can have major consequences for all companies and organizations involved in one of these attacks. Ransomware attacks can often cause operational downtime which can lead to loss of life when it comes to hospitals. System or operational downtime can also cause financial loss and hurt an organization&#x27;s reputation. An organization can attempt to restore systems by paying the amount demanded by the attacker, however this encourages future attacks and is not guaranteed to restore systems [1], [2]. I have focused this white paper specifically for Chief Information Security Officers (CISOs). Those are often the people who implement cybersecurity strategies and incident response. Information Security Analysts are also relevant readers, as they are the boots on the ground in these situations. The goal of this paper is to show that companies should choose an incident response method that chooses paying a ransom as a last resort. Exhausting every option before deciding to give into extortion. Companies and organizations should prioritize deterrents, prevention, backups and incident response plans ahead of paying ransoms according to federal agencies [1], [2].</p><p>Ransomware attacks are often staged through several steps. Attack actors will gain access through compromised credentials, vulnerabilities in software, phishing attacks, and many other system weaknesses [1]. Once attackers get a foothold into a system, they often try to find where important information is, and obtain more control over the system before encrypting data or destroying it [5]. If a company&#x27;s data is both encrypted and also stolen this is considered double extortion by CISA [1], [5]. Sometimes they will try to extract data before encrypting. If attackers extract data they are able to threaten to release it. This causes an issue with backups, because backups only restore systems and data, they don’t keep data from being released. It is suggested to not pay a ransom because there is no guarantee your organization will get anything back, and it creates an incentive for the actors to target more victims [2]. It is important for CISOs to understand that paying ransoms are in no way like regular commercial transactions. There is no way to ensure you will get what you pay for. And in the event you do, there is a chance copies of sensitive information have been made and can be used against you. Payment should not be used as a method for restoring a network. It is a last resort that will have lasting consequences. According to the FBI paying the ransom does not carry any guarantees and does not suggest a ransom is ever paid [2]. The decision to pay is a short term solution which can have long lasting negative impacts.</p><p>The important difference between choosing to pay a ransom or not comes down to a company&#x27;s ability to recover and restore what has been compromised. Having backups of data is one of the easier ways to recover data encrypted by an attack actor. The NIST suggests companies keep backups for systems and data recovery [3]. It is recommended that you test and maintain these backups often, and these can be used for other destructive circumstances you may encounter with attackers [3]. It is also important to keep backups separate from your current system and safe from attackers, otherwise the backups won’t be useful at all in an attack that compromises them [1], [2]. The FBI also recommends backups as a way to prevent ransomware attacks as well as being in compliance and ensuring vulnerabilities are patched. Countering ransomware attacks is a preemptive move not an incident response. There isn’t a lot you can do after a ransomware attack if you did not prepare beforehand.</p><p>Attacks can find their way into systems through vulnerabilities and third party services that have been compromised [1]. After an attack data needs to be restored accurately. Malware also needs to be removed to ensure the future integrity of systems and information [3]. Being able to quickly use backups to restore systems is also critical for response [3].</p><p>An argument can be made to pay a ransom, as it can be seen as a way to reduce immediate damage and loss. Depending on the company and organization, loss of systems or data can be detrimental. If you fail to prepare ahead of time paying a ransom may seem like an easy way out of a horrible situation. According to the FBI, paying ransoms will often cost more than the damage done by the attack. At first it will look like paying the ransom is the cheapest option. However, if you decide to pay the ransom your organization will still need to investigate and remediate any damage. There will be reputational damage, regulatory obligations as well as possible productivity issues if you pay a ransom. All of this adds up. Essentially payment does not ensure there won’t be other costs associated with the attack like recovery costs. Systems may need to be heavily tested and possibly rebuilt because of one ransomware attack which could have jeopardized the entire system. CISOs should weigh the costs of the ransom and aftermath of the attack against the cost of downtime and system rebuilding.</p><p>There is also the legal problem of paying ransoms. If an attacker is a sanctioned person or entity there can be consequences for paying the ransom [4]. Compliance with legal and regulatory rules is incredibly important for paying ransoms. It is best to consult professionals to see if paying is even an option in this area.</p><p>There is also an ethical problem when it comes to paying ransoms. The big question to consider is whether paying ransoms and criminal organizations for their attacks encourages this behaviour and future attacks. Even if weighing the costs of paying the ransom and recovering from it versus trying to restore systems through your own means is worth it, you and paying into a system that causes more harm than good. The funds generated from ransoms could also be going to other criminal activities. So then there are consequences further down the road from one organization deciding to pay a ransom. CISOs cannot just ignore these ethical concerns. Though not every ransom is equally bad. In some scenarios it could be considered to pay a ransom even with these ethical problems. Although this should only be done after exhausting every other pathway and in excruciating circumstances.</p><p>Now that we have covered the details of the problem and considerations we can dive into what is recommended when it comes to this problem as a whole. First, CISOs should establish a strong incident response policy in advance of an attack. In this response policy it should lay out everything the company or organization should try before resorting to paying a ransom. Before an attack companies and organizations should fight against how ransomware attacks start. Vulnerabilities in software and in people. Ensuring people are trained to not fall for phishing attacks as well as other social engineering tactics. As well as having backups of important systems and information. Once an attack occurs, you should isolate affected systems to ensure the attackers don’t get access to more than what they already have. It is recommended to report ransomware attacks and collect any evidence of them. Companies and organizations should also look to get the appropriate authorities involved whether it’s local law enforcement or the FBI. After making the proper authorities aware you can start assessing your options to recover without paying the ransom. First figure out the integrity of your backups. Make sure they are unaffected by the attack. Understand how long it could take to recover and implement backups as well as what data has been encrypted or destroyed. It is also good to figure out if the data or any sensitive or secretive information was exported. It is also important to calculate consequences of the downtime both operational and financially. It should also be taken into account whether your critical services or human lives are at stake if your company is a hospital for example. There are also legal and compliance requirements you must follow. If you determine a recovery is possible from backups or other methods the ransom payment should be denied as an option. If recovery is not possible you should assess the situation to figure out legal issues with paying, and how credible the attackers threats are when it comes to jeopardized systems and data. If a company or organization determines to pay a ransom, this won’t be anywhere close to the end of the road for the incident response. Diagnosing systems and vulnerabilities should be the first priority as well as communication, compliance and making employees and customers aware of the situation.</p><p>Ransomware stresses organizations in many ways normal malware doesn’t. There is legal and ethical complexity, uncertainty and extreme consequences beyond normal attacks. Paying ransoms can easily be seen as the easy way out, however, this can often be the most detrimental to an organization. The idea of this white paper is to show that paying ransoms is an absolute last resort. There are 100 steps to take before paying a ransom, whether its preparation or active response. There are few times where paying a ransom is needed. I hope however, CISOs reading this paper can implement the right policies to make sure paying a ransom is never needed.</p><h4>References</h4><p class="ref">[1] Cybersecurity and Infrastructure Security Agency (CISA), Federal Bureau of Investigation (FBI), National Security Agency (NSA), and Multi-State Information Sharing &amp; Analysis Center (MS-ISAC), “#StopRansomware Guide,” CISA, 2023. [Online]. Available: <a href="https://www.cisa.gov/stopransomware/ransomware-guide">https://www.cisa.gov/stopransomware/ransomware-guide</a>. [Accessed: Sep. 13, 2026].</p><p class="ref">[2] Federal Bureau of Investigation, “Ransomware,” FBI. [Online]. Available: <a href="https://www.fbi.gov/how-we-can-help-you/common-frauds-and-scams/ransomware">https://www.fbi.gov/how-we-can-help-you/common-frauds-and-scams/ransomware</a>. [Accessed: Sep. 13, 2026].</p><p class="ref">[3] T. McBride, M. Ekstrom, L. N. Lusty, J. T. Sexton, and A. Townsend, “Data Integrity: Recovering from Ransomware and Other Destructive Events,” NIST Special Publication 1800-11, National Institute of Standards and Technology, Sep. 2020. [Online]. Available: <a href="https://csrc.nist.gov/pubs/sp/1800/11/final">https://csrc.nist.gov/pubs/sp/1800/11/final</a>. [Accessed: Sep. 13, 2026].</p><p class="ref">[4] U.S. Department of the Treasury, Office of Foreign Assets Control, “Updated Advisory on Potential Sanctions Risks for Facilitating Ransomware Payments,” Sep. 21, 2021. [Online]. Available: <a href="https://ofac.treasury.gov/media/912981/download?inline">https://ofac.treasury.gov/media/912981/download?inline</a>. [Accessed: Sep. 13, 2026].</p><p class="ref">[5] Cybersecurity and Infrastructure Security Agency (CISA), Federal Bureau of Investigation (FBI), and Australian Signals Directorate’s Australian Cyber Security Centre (ASD’s ACSC), “#StopRansomware: Play Ransomware,” updated Jun. 4, 2025. [Online]. Available: <a href="https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-352a">https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-352a</a>. [Accessed: Sep. 13, 2026].</p></div>
+</div>
+</section>
+
+<section class="page" id="technical-documentation" aria-labelledby="doc-h">
+<div class="wrap">
+<h1 id="doc-h">Technical Documentation</h1>
+<p class="lede">Project 2: Digital Technical Documentation</p>
+<div class="ctx"><span class="badge">Substantially revised artifact</span><h2>Context statement</h2>
+<div class="todo"><strong class="flag">Write in your own words: about 200 to 250 words, using these six headings</strong>
+<ul>
+<li><b>What it is:</b> an eight-part, step-by-step guide to installing Wireshark on Windows, capturing your own web traffic, and comparing HTTP with HTTPS.</li>
+<li><b>Purpose:</b> let a beginner see for themselves what encryption hides, and finish with a saved, verified capture file.</li>
+<li><b>Audience:</b> beginning cybersecurity students who have never used Wireshark.</li>
+<li><b>Your role:</b> individual. You did the captures, wrote the guide, ran the user test, and revised it.</li>
+<li><b>Skills:</b> procedural writing, usability testing, information design (diagram, annotated screenshot, tables), accessibility (alt text, real headings, not relying on color), technical accuracy.</li>
+<li><b>Revision (the required substantial revision):</b> the graded Week 6 prototype was seven run-on steps. A first-time tester got stuck on what an interface is, where to find it, how to start a capture, and how to tell they were done. You added key terms, an annotated screenshot, a window diagram, an installer table, checkpoints, and a two-check finish, and fixed a mistyped filter and an outdated version number.</li>
+</ul></div></div>
+<div class="artifact-head"><h2>Seeing HTTP vs. HTTPS with Wireshark</h2><p>A beginner's guide for Windows · Samuel Oates</p></div>
+<div class="todo"><strong class="flag">Replace when ready</strong>This is the revised guide as of tonight. Send me your own-words version and I'll swap it in.</div>
+<div class="prose"><p>This guide walks you through installing Wireshark, recording your own
+web traffic, and comparing an unencrypted website (HTTP) with an
+encrypted one (HTTPS). By the end, you will have a saved capture file
+that shows what an observer on your network can and cannot see when you
+browse.</p>
+<h3>Before You Begin</h3>
+<h4>Who this guide is for</h4>
+<p>Beginning cybersecurity students who have never used Wireshark. You
+do not need any networking background. Every term you need is defined in
+<strong>Key terms</strong> below.</p>
+<h4>What you need</h4>
+<ul>
+<li><p>A 64-bit Windows 10 or Windows 11 computer</p></li>
+<li><p>Administrator access to that computer (Windows will ask you to
+approve the install)</p></li>
+<li><p>An internet connection and any web browser (Chrome, Edge, or
+Firefox)</p></li>
+<li><p>About 30 minutes</p></li>
+<li><p><strong>Permission to capture on your network.</strong> Capture
+only on your home network or another network you are allowed to monitor.
+Many school and workplace networks prohibit packet capture.</p></li>
+</ul>
+<h4>Key terms</h4>
+<div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Term</strong></th>
+<th><strong>What it means in this guide</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Packet</td>
+<td>A small chunk of data your computer sends or receives. Loading one
+web page creates hundreds of packets.</td>
+</tr>
+<tr>
+<td>Network interface</td>
+<td>The connection your computer uses to reach the network, usually
+<strong>Wi-Fi</strong> or a wired <strong>Ethernet</strong> cable.
+Wireshark listens on one interface at a time, so you must pick the one
+you are actually using.</td>
+</tr>
+<tr>
+<td>Capture</td>
+<td>A recording of the packets passing through an interface. You start
+it, browse, then stop it.</td>
+</tr>
+<tr>
+<td>Display filter</td>
+<td>Text you type into Wireshark to show only matching packets.
+Filtering hides the other packets; it does not delete them.</td>
+</tr>
+<tr>
+<td>HTTP</td>
+<td>The original web protocol. It is <strong>not encrypted</strong>, so
+anyone who can see the traffic can read it.</td>
+</tr>
+<tr>
+<td>HTTPS / TLS</td>
+<td>HTTP wrapped in TLS (Transport Layer Security) encryption. The
+contents are unreadable to observers.</td>
+</tr>
+<tr>
+<td>Client Hello</td>
+<td>The first message your browser sends when it opens an HTTPS
+connection. It includes the website’s name in plain text.</td>
+</tr>
+</tbody>
+</table></div>
+<h4>The Wireshark window at a
+glance</h4>
+<p>You will use the parts of the window labeled below throughout the
+guide. Come back to this diagram whenever a step mentions a part of the
+window.</p>
+<p><img src="img/wireshark-window-diagram.png" alt="Simplified diagram of the Wireshark main window, top to bottom: A, the toolbar with the blue shark-fin Start button and red square Stop button at the left; B, the display filter bar; C, the packet list, with one row per packet and columns for No., Time, Source, Destination, Protocol, and Info; D, the packet details pane, where you click arrows to expand sections such as Hypertext Transfer Protocol; E, the packet bytes pane; F, the status bar showing packet counts." loading="lazy"></p>
+<p><em>Figure 1. Simplified diagram of the Wireshark window. A: toolbar
+with the blue shark-fin Start button and red square Stop button. B:
+display filter bar. C: packet list. D: packet details. E: packet bytes
+(not used in this guide). F: status bar with packet counts.</em></p>
+<h3>Part 1: Install Wireshark</h3>
+<ol type="1">
+<li><p>Open your browser and go to the <a
+href="https://www.wireshark.org/download.html">Wireshark download
+page</a> (https://www.wireshark.org/download.html).</p></li>
+<li><p>Under the <strong>Stable Release</strong> heading, click
+<strong>Windows x64 Installer</strong>. The version number changes often
+(it was 5.0.0 when this guide was written). Always choose the stable
+release, not a development release.</p></li>
+<li><p>If a window asks you to donate, click <strong>No thanks, just
+download</strong>. The download starts.</p></li>
+<li><p>Open the downloaded file. Its name starts with Wireshark- and
+ends with .exe. You can open it from your browser’s downloads list or
+from your <strong>Downloads</strong> folder.</p></li>
+<li><p>When Windows asks <strong>Do you want to allow this app to make
+changes to your device?</strong>, click <strong>Yes</strong>.</p></li>
+<li><p>Work through the installer screens using the table below. Keep
+the default settings unless the table says otherwise.</p></li>
+</ol>
+<blockquote>
+<p><strong>Note:</strong> Not sure whether your PC is x64? Open
+<strong>Settings &gt; System &gt; About</strong> and look at
+<strong>System type</strong>. Most PCs say “64-bit operating system,
+x64-based processor.” If yours says “ARM-based processor,” choose
+<strong>Windows Arm64 Installer</strong> instead.</p>
+</blockquote>
+<div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Installer screen you see</strong></th>
+<th><strong>What to do</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Welcome to Wireshark Setup</td>
+<td>Click <strong>Next</strong>.</td>
+</tr>
+<tr>
+<td>License Agreement</td>
+<td>Click <strong>Noted</strong>. (Wireshark uses this button instead of
+“I Agree.”)</td>
+</tr>
+<tr>
+<td>Choose Components, Additional Tasks, Install Location</td>
+<td>Leave the defaults. Click <strong>Next</strong> on each.</td>
+</tr>
+<tr>
+<td>Packet Capture</td>
+<td>Make sure <strong>Install Npcap</strong> is checked, then click
+<strong>Next</strong>. Wireshark cannot capture traffic without
+Npcap.</td>
+</tr>
+<tr>
+<td>USB Capture</td>
+<td>Leave it unchecked. Click <strong>Install</strong>.</td>
+</tr>
+<tr>
+<td>Npcap License Agreement (a second, separate window)</td>
+<td>Click <strong>I Agree</strong>.</td>
+</tr>
+<tr>
+<td>Npcap Installation Options</td>
+<td>Leave the defaults. Click <strong>Install</strong>.</td>
+</tr>
+<tr>
+<td>Npcap Installation Complete</td>
+<td>Click <strong>Next</strong>, then <strong>Finish</strong>. You
+return to the Wireshark installer.</td>
+</tr>
+<tr>
+<td>Installation Complete</td>
+<td>Click <strong>Next</strong>, then <strong>Finish</strong>. If the
+installer asks to restart, choose <strong>Reboot now</strong> and click
+<strong>Finish</strong>.</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Screen names can differ slightly between versions. If you see a
+screen that is not listed, keep the default settings and click
+Next.</em></p>
+<blockquote>
+<p><strong>Checkpoint:</strong> Open the Start menu and launch
+<strong>Wireshark</strong>. You should see the Welcome screen with a
+<strong>Capture</strong> heading and a list of network connections under
+it (Figure 2).</p>
+</blockquote>
+<h3>Part 2: Choose Your
+Network Interface</h3>
+<p>Wireshark can only record traffic on the interface you choose. If you
+choose the wrong one, your capture will be empty. The list of interfaces
+is on the Welcome screen, directly under the <strong>Capture</strong>
+heading.</p>
+<p><img src="img/wireshark-interface-list.png" alt="Screenshot of the Wireshark Welcome screen. Under the Capture heading is a list of interfaces: Ethernet 4, Ethernet 3, Adapter for loopback traffic capture, three Local Area Connection entries, three OpenVPN entries, and Event Tracing for Windows. Callout 1 marks the list of interface names. Callout 2 marks the activity graph to the right of Ethernet 3, which shows a steadily moving line, making Ethernet 3 the correct choice on this computer." loading="lazy"></p>
+<p><em>Figure 2. The interface list on the Welcome screen (shown on a
+wired computer). Callout 1 marks the interface names; callout 2 marks
+the activity graph for Ethernet 3, the busiest real connection and the
+correct choice here. Your list will have different names.</em></p>
+<ol type="1">
+<li><p><strong>Close every browser window</strong> and any other apps
+that use the internet. This keeps the capture small, and it makes sure
+your browser starts fresh connections in Part 3.</p></li>
+<li><p>In Wireshark, find the list of interfaces under the
+<strong>Capture</strong> heading (Figure 2, callout 1).</p></li>
+<li><p>Decide which kind of connection you are using. If the network
+icon in your Windows taskbar shows <strong>Wi-Fi bars</strong>, look for
+an entry named <strong>Wi-Fi</strong>. If it shows a <strong>monitor
+with a cable</strong>, look for an entry named
+<strong>Ethernet</strong>.</p></li>
+<li><p>If you see more than one Wi-Fi or Ethernet entry, choose the one
+whose activity graph is moving (Figure 2, callout 2). A flat line or no
+line means no traffic.</p></li>
+</ol>
+<blockquote>
+<p><strong>Note:</strong> Ignore entries named <strong>Adapter for
+loopback traffic capture</strong>, <strong>Local Area
+Connection</strong>*, anything with <strong>VPN</strong> in the name,
+and <strong>Event Tracing for Windows</strong>. Loopback traffic often
+shows a busy graph, as in Figure 2, but it is your computer talking to
+itself, not to the internet.</p>
+</blockquote>
+<h3>Part 3: Start a
+Capture and Visit Two Websites</h3>
+<ol type="1">
+<li><p><strong>Double-click the name of your interface</strong> (for
+example, <strong>Wi-Fi</strong>). The capture starts immediately. Or:
+click the interface once to highlight it, then click the blue shark-fin
+<strong>Start</strong> button at the left end of the toolbar (Figure 1,
+A).</p></li>
+<li><p>Confirm the capture is running: new rows scroll into the packet
+list (Figure 1, C), and the <strong>Packets</strong> count in the status
+bar (Figure 1, F) keeps rising. If nothing appears after about 10
+seconds, see <strong>Troubleshooting</strong>.</p></li>
+<li><p>Open your browser. In the address bar, type the full address
+http://httpforever.com, including http://, and press
+<strong>Enter</strong>. Typing http:// stops the browser from switching
+to a secure connection. If the browser shows a security warning, choose
+the option to continue; this is a safe test site that intentionally does
+not use encryption.</p></li>
+<li><p>After the page loads, type https://wikipedia.org in the address
+bar and press <strong>Enter</strong>.</p></li>
+<li><p>Go back to Wireshark and click the red square
+<strong>Stop</strong> button on the toolbar (Figure 1, A).</p></li>
+</ol>
+<blockquote>
+<p><strong>Checkpoint:</strong> New rows stop appearing in the packet
+list and the <strong>Packets</strong> count in the status bar stops
+changing.</p>
+</blockquote>
+<h3>Part 4: Filter for
+Unencrypted HTTP Traffic</h3>
+<ol type="1">
+<li><p>Click in the display filter bar labeled <strong>Apply a display
+filter</strong> (Figure 1, B).</p></li>
+<li><p>Type http and press <strong>Enter</strong>.</p></li>
+</ol>
+<blockquote>
+<p><strong>Checkpoint:</strong> The filter bar turns green, every row in
+the <strong>Protocol</strong> column says HTTP, and the status bar shows
+a smaller <strong>Displayed</strong> count. If the bar turns red, the
+filter has a typo; check the spelling and press <strong>Enter</strong>
+again.</p>
+</blockquote>
+<h3>Part 5: Read an HTTP Request</h3>
+<ol type="1">
+<li><p>In the packet list, find a row whose <strong>Info</strong> column
+begins with <strong>GET</strong>, such as GET / HTTP/1.1. Click that row
+once.</p></li>
+<li><p>In the packet details pane (Figure 1, D), click the arrow next to
+<strong>Hypertext Transfer Protocol</strong> to expand it.</p></li>
+<li><p>Read the first few lines under it. You should see lines similar
+to these:</p></li>
+</ol>
+<blockquote>
+<p>Host: httpforever.com\r\n</p>
+<p>User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) ...</p>
+</blockquote>
+<p>Host is the website you requested. User-Agent describes your browser
+and operating system; the exact text depends on your browser. The \r\n
+at the end of each line is a marker that means “end of line” and can be
+ignored.</p>
+<p><strong>Why this matters:</strong> Wireshark can show these details
+because HTTP is not encrypted. Anyone positioned between you and the
+website, such as someone on the same public Wi-Fi, could read the same
+information, including which page you asked for.</p>
+<h3>Part 6: Compare
+with Encrypted HTTPS Traffic</h3>
+<ol type="1">
+<li><p>Delete the text in the filter bar, type tls.handshake.type == 1,
+and press <strong>Enter</strong>. This filter shows only Client Hello
+packets.</p></li>
+<li><p>Find the row whose <strong>Info</strong> column reads
+<strong>Client Hello (SNI=wikipedia.org)</strong> or <strong>Client
+Hello (SNI=www.wikipedia.org)</strong>. The <strong>Protocol</strong>
+column usually says <strong>TLSv1.3</strong>.</p></li>
+<li><p>Change the filter to tls and press <strong>Enter</strong>. This
+shows all TLS packets, not just Client Hellos.</p></li>
+<li><p>Click any row whose <strong>Info</strong> column says
+<strong>Application Data</strong>.</p></li>
+<li><p>In the packet details pane, expand <strong>Transport Layer
+Security</strong>. Instead of readable lines like the ones in Part 5,
+you see <strong>Encrypted Application Data</strong> followed by a string
+of unreadable characters.</p></li>
+</ol>
+<p>The Client Hello names the site in plain text through a field called
+<strong>SNI (Server Name Indication)</strong>, so the server knows which
+website you want. Everything after that is encrypted. The table
+summarizes what an observer could see:</p>
+<div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>What an observer can see</strong></th>
+<th><strong>HTTP (httpforever.com)</strong></th>
+<th><strong>HTTPS (wikipedia.org)</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Which website you visited</td>
+<td>Yes</td>
+<td>Yes (from the SNI)</td>
+</tr>
+<tr>
+<td>Which page you requested</td>
+<td>Yes</td>
+<td>No</td>
+</tr>
+<tr>
+<td>Your browser details (User-Agent)</td>
+<td>Yes</td>
+<td>No</td>
+</tr>
+<tr>
+<td>The page content</td>
+<td>Yes</td>
+<td>No</td>
+</tr>
+</tbody>
+</table></div>
+<h3>Part 7: Save Your Capture</h3>
+<ol type="1">
+<li><p>Click <strong>File &gt; Save As</strong>.</p></li>
+<li><p>Choose a folder you can find again, such as
+<strong>Documents</strong>.</p></li>
+<li><p>In <strong>File name</strong>, type http-vs-https. Leave the file
+type as <strong>pcapng</strong>.</p></li>
+<li><p>Click <strong>Save</strong>. Wireshark saves every captured
+packet, even ones hidden by the current filter.</p></li>
+</ol>
+<blockquote>
+<p><strong>Checkpoint:</strong> The Wireshark title bar now shows
+http-vs-https.pcapng.</p>
+</blockquote>
+<h3>Part 8: Confirm You
+Finished Successfully</h3>
+<p>Reopen your saved file and run two checks. The results appear in the
+<strong>Info</strong> column of the packet list (Figure 1, C).</p>
+<ol type="1">
+<li><p>Close Wireshark.</p></li>
+<li><p>In File Explorer, open the folder you chose and double-click
+http-vs-https.pcapng. Wireshark opens with your capture.</p></li>
+<li><p>Run both checks in the table below. For each one, type the filter
+into the filter bar, press <strong>Enter</strong>, and look in the
+<strong>Info</strong> column.</p></li>
+</ol>
+<div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Check</strong></th>
+<th><strong>Type this filter</strong></th>
+<th><strong>You should see in the Info column</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1. HTTP request</td>
+<td>http.request</td>
+<td>At least one row reading GET / HTTP/1.1. Click it and expand
+<strong>Hypertext Transfer Protocol</strong> to confirm Host:
+httpforever.com.</td>
+</tr>
+<tr>
+<td>2. HTTPS connection</td>
+<td>tls.handshake.type == 1</td>
+<td>A row reading <strong>Client Hello (SNI=wikipedia.org)</strong> or
+<strong>(SNI=www.wikipedia.org)</strong>.</td>
+</tr>
+</tbody>
+</table></div>
+<blockquote>
+<p><strong>You are done when both checks find a match.</strong> If
+either check shows no rows, see <strong>Troubleshooting</strong>, then
+repeat Parts 3 through 8 with a new capture.</p>
+</blockquote>
+<h3>Filter Quick Reference</h3>
+<div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Filter</strong></th>
+<th><strong>Shows</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>http</td>
+<td>All unencrypted web traffic</td>
+</tr>
+<tr>
+<td>http.request</td>
+<td>Only requests your browser sent (for example, GET)</td>
+</tr>
+<tr>
+<td>tls</td>
+<td>All encrypted (TLS) traffic</td>
+</tr>
+<tr>
+<td>tls.handshake.type == 1</td>
+<td>Only Client Hello packets, which name the site you connected to</td>
+</tr>
+<tr>
+<td>dns</td>
+<td>Lookups your computer made to find website addresses before
+connecting</td>
+</tr>
+</tbody>
+</table></div>
+<h3>Troubleshooting</h3>
+<div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Problem</strong></th>
+<th><strong>Likely cause</strong></th>
+<th><strong>Fix</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>No packets, or only a few, appear after starting the capture.</td>
+<td>You chose the wrong interface.</td>
+<td>Click <strong>Stop</strong>, then <strong>File &gt; Close</strong>.
+When asked about saving, choose the option that does not save. Repeat
+Part 2 and pick the interface with a moving activity graph.</td>
+</tr>
+<tr>
+<td>No Wi-Fi or Ethernet entry appears in the interface list.</td>
+<td>Npcap was not installed.</td>
+<td>Run the Wireshark installer again and make sure <strong>Install
+Npcap</strong> is checked on the Packet Capture screen.</td>
+</tr>
+<tr>
+<td>The browser shows a “not secure” warning for httpforever.com.</td>
+<td>The site intentionally uses unencrypted HTTP.</td>
+<td>Choose the option to continue to the site. It is a safe test
+site.</td>
+</tr>
+<tr>
+<td>The http filter shows no rows.</td>
+<td>Your browser switched httpforever.com to HTTPS.</td>
+<td>Start a new capture and type the full address
+http://httpforever.com, including http://.</td>
+</tr>
+<tr>
+<td>No Client Hello for Wikipedia.</td>
+<td>Wikipedia was already open before the capture began. Refreshing
+reuses the existing connection, so no new Client Hello is sent.</td>
+<td>Close every browser window, start a new capture, then open the
+browser and go to https://wikipedia.org.</td>
+</tr>
+<tr>
+<td>The Client Hello row’s Protocol column says <strong>QUIC</strong>
+instead of TLS.</td>
+<td>Your browser used the newer HTTP/3 protocol.</td>
+<td>Nothing to fix. QUIC also uses TLS encryption, and the row still
+counts for Check 2.</td>
+</tr>
+<tr>
+<td>The filter bar turns red.</td>
+<td>The filter has a typo.</td>
+<td>Check the spelling, the periods, and the two equals signs in ==
+1.</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+</div>
+</section>
+
+<section class="page" id="usability-report" aria-labelledby="use-h">
+<div class="wrap">
+<h1 id="use-h">Usability Report</h1>
+<p class="lede">Project 3: Usability Study and Technical Recommendation Report (team project)</p>
+<div class="ctx"><h2>Context statement</h2>
+<div class="todo"><strong class="flag">Write in your own words: about 150 to 250 words, using these six headings</strong>
+<ul>
+<li><b>What it is:</b> a team usability study and recommendation report on SPOT, the app for AppalCART bus routes in Boone.</li>
+<li><b>Purpose:</b> find out whether riders can plan a trip to an unfamiliar place in SPOT, and recommend fixes in priority order.</li>
+<li><b>Audience:</b> the people who maintain or decide on SPOT, such as AppalCART and its developers; the users studied were Boone residents and App State students.</li>
+<li><b>Your role:</b> name exactly what you did (moderating sessions, writing sections, the data table, recommendations?) and separate it from the team's work.</li>
+<li><b>Skills:</b> usability testing, research questions, careful use of a small sample (3 participants, 5 sessions, 3 of 5 tasks completed), data presentation, prioritized recommendations, collaborative writing.</li>
+<li><b>Revision:</b> for the portfolio, the report's section titles are now real headings, so screen readers and skimmers can move through it. Add anything else you changed.</li>
+</ul></div></div>
+<div class="artifact-head"><h2>SPOT Mobile Application Usability Study and Technical Recommendation Report</h2><p>Final team report · November 8, 2026</p></div>
+<div class="prose">
+
+<h3>1. Executive Summary</h3>
+<p>Our team evaluated SPOT, the mobile app used to view AppalCART bus
+routes and arrival information in Boone. We wanted to see whether
+someone could use the app to figure out how to reach an unfamiliar
+destination, compare possible routes, and rely on the information shown
+for a trip. These are common situations for App State students and other
+Boone residents who depend on the bus system.</p>
+<p>We observed three participants across five task sessions. Three tasks
+were completed and two were not. Participants used an external app in
+three of the five sessions, and moderator assistance was needed in two.
+The testing pointed to three main problems: SPOT does not provide a
+convenient way to search for an unfamiliar destination, showing several
+routes together can make the map hard to read, and stop availability or
+arrival information may not clearly reflect service disruptions. The
+most serious case involved a stop that was unavailable even though the
+app did not warn the participant or change its arrival display.</p>
+<p>We recommend putting stop closures and service alerts first, adding
+destination search that connects locations with nearby stops, and
+improving how routes are filtered and highlighted. Arrival predictions
+should also show when the information was last updated and whether it is
+live or based on a schedule. These changes would help riders make better
+decisions without switching between apps. Our sample was small, so the
+results should guide further design and testing rather than be treated
+as a measurement of all SPOT users.</p>
+<h3>2. Study Context and Introduction</h3>
+<h4>2.1 Evaluated System</h4>
+<p>This report documents the usability testing of SPOT, the primary
+mobile application currently used to track the bus system for bus
+commuters in the Boone, NC area. The SPOT application serves as the
+primary digital gateway for passengers navigating the AppalCART bus
+network.</p>
+<h4>2.2 Target Audience and intended users</h4>
+<p>The primary users for SPOT in the region consists of Boone residents,
+and Appalachian State University students, faculty and staff. These
+users rely on public transportation to commute between campus,
+residential areas, and local businesses. The technical literacy of the
+users will span a large spectrum of technical literacy as a user can be
+any person currently living in Boone that uses the network.</p>
+<h4>2.3 Core Usability Problem</h4>
+<p>The primary motivation behind this document is to study the
+persistent user friction between the SPOT app and its users through its
+associated navigational architecture and visual design. The application
+is characterized by an outdated, overly complex user interface that
+makes it difficult for users to use the bus system effectively with
+it.</p>
+<h3>3. Research Questions</h3>
+<ul>
+<li><blockquote>
+<p>Given a start location and a destination the user has not been to
+before, does the user search for the destination on SPOT, or do they
+turn to other sources of information?</p>
+</blockquote></li>
+</ul>
+<ul>
+<li><blockquote>
+<p>Once the user knows <em>where</em> the destination is, do they enable
+all routes to show at once? In batches? Or one at a time?</p>
+</blockquote></li>
+<li><blockquote>
+<p>Can the user find the nearest bus stop from their starting location
+that will take them to their destination?</p>
+</blockquote></li>
+</ul>
+<ul>
+<li><blockquote>
+<p>Did the user successfully plan a route to their destination?</p>
+</blockquote></li>
+</ul>
+<h3>4. Methods</h3>
+<h4>4.1 Participants and Setting</h4>
+<p>We tested three participants in five sessions. Recruitment criteria
+included living in Boone, having a smartphone capable of running SPOT,
+and being unfamiliar with the destination given in the scenario. This
+last criteria was important because we wanted to evaluate the process of
+discovering a route, not just whether someone could repeat a commute
+they already knew. The small number of sessions allowed us to observe
+specific problems in detail, but it does not support broad estimates of
+how often every SPOT rider encounters them.</p>
+<p>Sessions were conducted in person on participants’ own phones.
+Moderators explained the purpose of the study and told participants that
+the interface, rather than their individual performance, was being
+evaluated. The team recorded manual, non-identifying notes, and the
+final report refers to participants only as P1, P2, and P3.</p>
+<h4>4.2 Test Tasks and Procedure</h4>
+<p>The task scenarios represented three kinds of trips. First,
+participants were asked to find an unfamiliar restaurant and determine
+how to reach it. Second, they had to plan a trip from campus to a
+friend’s apartment. Third, they had to travel to a local shop to get a
+car part, potentially requiring more than one route. The scenario
+included an alternative apartment starting point for someone who did not
+live near a bus route. These were prompts for route planning, not trips
+we verified by physically riding the bus in most of the cases.</p>
+<p>Moderators presented the scenarios in sequence and observed
+participants as they used the app. Notes captured whether a task was
+completed, use of third-party maps, requests for assistance, confusion
+with menus or map routes, and relevant service-status problems. Task
+completion was recorded as completed or not completed. We also tracked
+external app use and moderator assistance as separate observations,
+using another app did not automatically mean that a participant failed
+the task.</p>
+<h4>4.3 How We Interpreted the Evidence</h4>
+<p>The observations were grouped by problem rather than presented as
+separate stories about each participant. We compared repeated patterns
+and paid particular attention to problems that could prevent task
+completion or cause a rider to act on misleading information. Since the
+notes did not include a complete set of task times or standardized
+severity scores, we did not calculate those measures after the fact.</p>
+<h3>5. Findings</h3>
+<h4>5.1 Unfamiliar destinations are difficult to locate without search</h4>
+<p>Evidence: In P3’s unfamiliar-restaurant session (Scenario 1), the
+participant manually searched the map using only a general description
+of the restaurant’s location. The session ended without task completion,
+and moderator assistance was recorded. The notes explicitly identify the
+lack of a destination search feature as an obstacle. This was one
+directly observed session, not a repeated test of the same search
+task.</p>
+<p>Consequence: A traveler who knows a business name but not its
+location must first determine where the business sits relative to bus
+routes and stops. That adds work before route selection can begin and
+may make an otherwise straightforward trip impossible to plan inside
+SPOT. For new students, visitors, and riders traveling to unfamiliar
+places.</p>
+<h4>5.2 Displaying several routes at once makes the map difficult to interpret</h4>
+<p>Evidence: In P1’s trip to class and P3’s trip to a friend’s
+apartment, participants enabled multiple routes while trying to identify
+a useful one. The overlapping lines cluttered the map. P3 also described
+or demonstrated a slow, difficult-to-navigate display in the recorded
+notes. Both participants completed these two tasks anyway. Thus, route
+clutter appeared in two sessions involving two different participants,
+but it was not itself recorded as the cause of a failed task.</p>
+<p>Consequence: Overlapping route lines obscure the relationship between
+stops, roads, and route choices. Users may spend more time comparing
+possible buses or mistakenly follow an irrelevant route. The difficulty
+is especially important for someone unfamiliar with route names or the
+town’s geography. A clearer default route display and controls for
+filtering or highlighting relevant routes could reduce the visual
+burden.</p>
+<h4>5.3 Stop and arrival information does not always support dependable travel decisions</h4>
+<p>Evidence: In P2’s attempt to return to campus, the South Lot stop on
+the Blue Route was unavailable, but the notes report no warning in SPOT
+and no update to the displayed arrival time. P2 did not complete the
+task and required assistance. The notes estimate that following the
+misleading information could have cost 30 minutes</p>
+<p>Consequence: A missing disruption alert may lead riders to wait at an
+unusable stop or choose a trip they cannot complete as planned.</p>
+<h4>5.4 Overall Task Results</h4>
+<p>Across the five task sessions, participants completed three tasks and
+did not complete two. Another app was used in three sessions, and
+moderators provided assistance in two. These measures overlap. For
+example, the use of an external map does not necessarily mean a
+participant failed. The table below separates these observations so the
+results are not interpreted as five different groups of people. The
+sessions involved only three participants, and some participants
+completed more than one task.</p>
+<h3>6. Data Visualization</h3>
+<h4>6.1 Table</h4>
+<div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Measure</strong></th>
+<th><strong>Observed sessions</strong></th>
+<th><strong>Interpretation</strong></th>
+</tr>
+<tr>
+<th>Task completed</th>
+<th>3 of 5 (60%)</th>
+<th>P1 completed two tasks; P3 completed one</th>
+</tr>
+<tr>
+<th>Task not completed</th>
+<th>2 of 5 (40%)</th>
+<th>One task each for P2 and P3</th>
+</tr>
+<tr>
+<th>External app used</th>
+<th>3 of 5 (60%)</th>
+<th>Could occur even when a task was completed</th>
+</tr>
+<tr>
+<th>Moderator assistance</th>
+<th>2 of 5 (40%)</th>
+<th>P2’s task and P3’s restaurant task</th>
+</tr>
+<tr>
+<th>Route clutter observed</th>
+<th>2 of 5 (40%)</th>
+<th>P1’s class trip and P3’s apartment trip</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div>
+<h4>6.2 table explanation</h4>
+<p>The table above gives a snapshot of the main observations, but the
+percentages should not be taken as population estimates. With only five
+sessions, a single result changes a percentage by 20 points. The table
+is most useful for showing where participants encountered obstacles
+during our specific test tasks. In particular, the two incomplete tasks
+were connected to different problems: locating an unfamiliar destination
+and relying on unavailable-stop information.</p>
+<h3>7. Prioritized Recommendations</h3>
+<h4>7.1 Priority 1: Make Stop Closures and Disruptions Visible</h4>
+<p>SPOT should clearly mark stops that are temporarily closed or
+unavailable and provide warnings directly on the map. If a stop is
+closed, the app should remove any inaccurate arrival predictions and
+direct users toward an alternative stop when possible. This
+recommendation addresses P2’s unsuccessful task involving the South Lot
+stop, where the app failed to communicate that the stop was unavailable.
+Providing accurate service alerts would prevent riders from wasting time
+waiting at closed stops and make the app more dependable.</p>
+<h4>7.2 Priority 2: Add Search by Destination Name or Address</h4>
+<p>SPOT should allow users to search for destinations by name or address
+rather than requiring them to manually locate places on the map. The app
+could then display nearby bus stops and highlight routes that would help
+users reach their destination. This recommendation addresses P3’s
+unsuccessful restaurant task, where the participant struggled to locate
+an unfamiliar destination. This would effectively solve the problem of
+having to use a separate app for directions.</p>
+<h4>7.3 Priority 3: Improve Route Filtering and Highlighting</h4>
+<p>SPOT should improve how routes are displayed by allowing users to
+highlight individual routes while dimming or hiding unrelated ones. This
+would make it easier to compare routes without overcrowding the map with
+overlapping lines. During testing, P1 and P3 both experienced difficulty
+navigating the map when multiple routes were enabled</p>
+<h4>7.4 Priority 4: Show the Reliability of Arrival Predictions</h4>
+<p>SPOT should have a way to display when arrival information was last
+updated and indicate whether arrival times are based on live vehicle
+tracking or scheduled times. If live information becomes unavailable,
+the app should notify users instead of displaying potentially outdated
+predictions. This recommendation relates to P2’s experience with the
+unavailable South Lot stop, where the arrival information did not
+reflect the disruption.</p>
+<h3>8. Study Limitations</h3>
+<p>The main limitation of our study was the small sample size, with only
+three participants across five task sessions. This means our findings
+may not represent the experiences of all SPOT users, especially those
+who are more familiar with the bus system. We also tested specific route
+planning scenarios rather than observing participants during their daily
+commutes. Since our data was collected through moderator notes instead
+of screen recordings or automated tracking, we could not accurately
+measure task completion times or every interaction with the app.</p>
+<h3>9. Conclusion</h3>
+<p>Our usability study showed that SPOT can support basic bus route
+planning, but certain parts of the experience still make it harder for
+riders to get where they need to go. Three of the five tasks were
+completed, while the other two were not. The most important problems we
+observed were the difficulty of finding an unfamiliar destination, map
+clutter when several routes were enabled, and a lack of useful warning
+when a bus stop was unavailable. These problems affect different parts
+of a trip, from choosing where to go to knowing whether the bus
+information can be trusted.</p>
+<p>Based on the evidence, we believe the first improvement should be
+communicating closures and disruptions accurately. Adding destination
+search would then make the app easier to use for people who do not
+already know Boone’s bus routes. Better route filtering and clearer
+arrival-time labels would help riders compare options and understand the
+information displayed. Although our sample was small, the sessions
+identified specific problems that can be addressed and tested again.
+Making these changes could help SPOT become a more complete and
+dependable tool.</p>
+</div>
+</div>
+</section>
+
+<section class="page" id="professional-communication" aria-labelledby="pro-h">
+<div class="wrap">
+<h1 id="pro-h">Professional Communication</h1>
+<p class="lede">Project 4: Professional Technical Communication Package</p>
+<div class="ctx"><h2>Context statement</h2>
+<div class="todo"><strong class="flag">Write in your own words: about 150 to 250 words, using these six headings</strong>
+<ul>
+<li><b>What it is:</b> a four-part application package: targeted résumé, application message, project spotlight, and a spoken job-talk response.</li>
+<li><b>Purpose:</b> show a hiring team how your coursework and projects fit a specific internship.</li>
+<li><b>Audience:</b> Capital One's campus recruiters and cyber hiring managers for the Cyber Security Internship Program, Summer 2027.</li>
+<li><b>Your role:</b> individual.</li>
+<li><b>Skills:</b> audience analysis of a real posting, professional communication, translating class work into evidence, adapting one experience to four purposes.</li>
+<li><b>Revision:</b> the first draft relied on placeholders. The final uses real evidence from the Wireshark user test and states your role as database team lead.</li>
+</ul></div></div>
+<div class="artifact-head"><h2>Professional Technical Communication Package</h2><p>Prepared for the Capital One Cyber Security Internship Program, Summer 2027</p></div>
+<div class="todo"><strong class="flag">Waiting on your final version</strong>Send me your finished Project 4 and I'll add the strongest pieces here: the spotlight and the job talk, plus the résumé without your phone or email.</div>
+</div>
+</section>
+
+<section class="page" id="final-reflection" aria-labelledby="ref-h">
+<div class="wrap">
+<h1 id="ref-h">Final Reflection</h1>
+<p class="lede">How I developed as a technical communicator this semester</p>
+<div class="todo"><strong class="flag">Write in your own words: about 650 to 750 words, an argument about your growth, not a recap</strong>
+<ul>
+<li><b>Claim (first paragraph):</b> at the start of the semester you thought technical writing meant explaining a topic correctly. Now you think it means designing for what a real person does with the document, and the only way to know is to test it.</li>
+<li><b>Evidence 1, procedures:</b> in the Wireshark test the beginner got stuck on the tool before reaching the security concept. Everything you had to say out loud became part of the guide.</li>
+<li><b>Evidence 2, users:</b> in the SPOT study riders left the app for other map apps, and a closed stop showed no warning. Trust and missing information mattered more than appearance.</li>
+<li><b>Evidence 3, audience:</b> the white paper made you write for a CISO's decision; Project 4 made you translate class work for a recruiter. Same skills, different reader.</li>
+<li><b>Revision:</b> how it changed from fixing sentences to watching someone use the document and rebuilding the parts that failed.</li>
+<li><b>Collaboration:</b> the SPOT team, splitting observation and writing. Optionally the database team you led.</li>
+<li><b>Still improving:</b> one honest weakness, for example long, dense paragraphs (the white paper) or testing too late.</li>
+<li><b>Transfer:</b> incident reports, security findings, code documentation, explaining risk to non-technical people in an internship.</li>
+<li><b>Best example of growth:</b> name the project (likely Project 2) and say why in one or two sentences.</li>
+</ul></div>
+</div>
+</section>
+</main>
+
+<style>
+footer{border-top:1px solid var(--rule);padding:20px 0 32px;color:var(--muted);font-size:14px}
+</style>
+<footer><div class="wrap">Samuel Oates · Technical writing ePortfolio · Appalachian State University · 2026</div></footer>
+
+<script>
+{
+  const pages = [...document.querySelectorAll('main section.page')];
+  const links = [...document.querySelectorAll('nav a[href^="#"]')];
+  document.documentElement.classList.add('js');
+  const show = () => {
+    const id = (location.hash || '#home').slice(1);
+    const target = pages.find(p => p.id === id) || pages[0];
+    pages.forEach(p => p.classList.toggle('on', p === target));
+    links.forEach(a => a.getAttribute('href') === '#' + target.id && a.closest('header') ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
+    document.title = (target.id === 'home' ? '' : target.querySelector('h1').textContent + ' · ') + 'Samuel Oates ePortfolio';
+    window.scrollTo(0, 0);
+    if (location.hash) target.querySelector('h1').setAttribute('tabindex', '-1'), target.querySelector('h1').focus({preventScroll: true});
+  };
+  window.addEventListener('hashchange', show);
+  show();
+}
+</script>
+</body>
+</html>
