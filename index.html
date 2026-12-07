@@ -62,6 +62,7 @@ main section.page{padding-block:clamp(28px,5vw,56px) 64px}
 .js main section.page.on{display:block}
 .page h1:focus{outline:none}
 .page>.wrap>h1{font-size:clamp(32px,5vw,48px);margin:0 0 12px}
+.intro p{max-width:62ch;margin:0 0 14px}
 .lede{font-size:19px;color:var(--muted);max-width:62ch;margin:0 0 28px}
 .prose{max-width:70ch;overflow-wrap:anywhere}
 .prose h3{font-size:26px;margin:40px 0 10px}
@@ -105,16 +106,15 @@ blockquote{margin:16px 0;padding:10px 16px;border-left:4px solid var(--slate);ba
 <div>
 <h1 id="home-h">Samuel Oates</h1>
 <p class="lede">Computer Science student, cybersecurity minor, Appalachian State University</p>
-<div class="todo"><strong class="flag">Write in your own words: Home introduction (about 100 words)</strong>
-<ul>
-<li>One or two sentences: who you are (CS major, cybersecurity minor, App State, graduating December 2027).</li>
-<li>Your area of interest: network and cloud security, FinTech.</li>
-<li>Two to four sentences on what the portfolio contains: four projects from your technical writing course (a white paper on ransomware payments, a Wireshark guide, a usability study of the SPOT bus app, and an internship application package) plus a final reflection.</li>
-</ul></div>
+<div class="intro">
+<p>I'm Samuel Oates, a Computer Science major with a minor in Cybersecurity at Appalachian State University. I expect to graduate with my Bachelor's in Fall 2027 and then pursue my Master's at App State.</p>
+<p>I'm interested in penetration testing, red team and blue team security work, and data analysis.</p>
+<p>This portfolio contains four projects from my technical writing course: a technical white paper on handling ransomware attacks, a beginner's guide to Wireshark, a usability study of the SPOT bus app, and an internship application package. It closes with a final reflection on my growth as a technical communicator.</p>
+</div>
 </div>
 <nav class="contents" aria-label="Major projects">
 <a href="#ethics-white-paper"><span class="n">Project 1</span><span class="t">Ransom Response</span><span class="s">Technical ethics white paper for security leaders</span></a>
-<a href="#technical-documentation"><span class="n">Project 2 · Revised artifact</span><span class="t">Seeing HTTP vs. HTTPS with Wireshark</span><span class="s">Step-by-step guide, rebuilt after a user test</span></a>
+<a href="#technical-documentation"><span class="n">Project 2 · Revised artifact</span><span class="t">Wireshark Beginners Guide</span><span class="s">Step-by-step guide, rebuilt after a user test</span></a>
 <a href="#usability-report"><span class="n">Project 3 · Team project</span><span class="t">SPOT App Usability Study</span><span class="s">Usability testing and recommendations for Boone's bus app</span></a>
 <a href="#professional-communication"><span class="n">Project 4</span><span class="t">Professional Communication Package</span><span class="s">Résumé, application message, project spotlight, and job talk</span></a>
 <a class="wide" href="#final-reflection"><span class="t">Final Reflection</span><span class="s">How my approach to technical communication changed this semester</span></a>
@@ -126,15 +126,12 @@ blockquote{margin:16px 0;padding:10px 16px;border-left:4px solid var(--slate);ba
 <div class="wrap">
 <h1 id="about-h">About</h1>
 <p class="lede">Professional profile</p>
-<div class="todo"><strong class="flag">Write in your own words: Professional profile (about 150 to 200 words)</strong>
-<ul>
-<li>Major and focus: B.S. in Computer Science with a cybersecurity minor at App State, expected December 2027.</li>
-<li>Technical interests: network security, cloud security, financial technology.</li>
-<li>Skills you're building, each tied to something you did: Wireshark and packet analysis (Project 2), SQL and MySQL (led the lemonade stand database team), Java, R for statistics, Linux command line.</li>
-<li>Upcoming: Ethical Hacking and Cyber Forensics electives.</li>
-<li>Career goal: a security internship, such as Capital One's Cyber Security Internship. Mention your interest in working in Europe only if you want it public.</li>
-<li>Optional: your apartment job (grounds, cleaning, pool maintenance, CPO certification) as evidence of reliability and troubleshooting.</li>
-</ul></div>
+<div class="prose">
+<p>I'm a Computer Science major with a minor in Cybersecurity at Appalachian State University. I expect to finish my Bachelor's in Fall 2027 and then continue at App State for my Master's.</p>
+<p>My main interests are penetration testing, red team and blue team security work, and data analysis. I like understanding how systems work well enough to find where they break, and then explaining what I found so it can be fixed.</p>
+<p>The skills I'm building right now come from real projects. I've used Wireshark to capture and compare HTTP and HTTPS traffic, and I wrote a beginner's guide on it. I led a team in my database course, where I designed the conceptual model and built the database in MySQL. I've also programmed in Java, run statistical analysis in R, and worked on the Linux command line.</p>
+<p>My next goal is a cybersecurity internship, such as Capital One's Cyber Security Internship Program, where I can apply these skills on a real security team.</p>
+</div>
 </div>
 </section>
 
@@ -143,15 +140,8 @@ blockquote{margin:16px 0;padding:10px 16px;border-left:4px solid var(--slate);ba
 <h1 id="eth-h">Ethics White Paper</h1>
 <p class="lede">Project 1: Technical Ethics White Paper</p>
 <div class="ctx"><h2>Context statement</h2>
-<div class="todo"><strong class="flag">Write in your own words: about 150 to 250 words, using these six headings</strong>
-<ul>
-<li><b>What it is:</b> a white paper arguing that paying a ransom should be a last resort, with IEEE-style citations to CISA, the FBI, NIST SP 1800-11, and the Treasury's OFAC advisory.</li>
-<li><b>Purpose:</b> help organizations decide before an attack, so payment is never the default; recommends an incident response policy, tested offline backups, isolation, reporting, and a recovery assessment before payment is considered.</li>
-<li><b>Audience:</b> Chief Information Security Officers, with security analysts as secondary readers.</li>
-<li><b>Your role:</b> individual project. You researched, wrote, and cited it yourself.</li>
-<li><b>Skills:</b> research with government sources, audience analysis, ethical argument, weighing counterarguments (paying to reduce downtime), recommendations.</li>
-<li><b>Revision:</b> say what you changed for the portfolio. If nothing, one honest line works, such as "presented as submitted; the paper's long paragraphs are the first thing I would break up with headings."</li>
-</ul></div></div>
+<p>Here is my Ethics White Paper, discussing the ethics of paying attackers, as well as how to handle ransomware attacks and respond appropriately. The purpose of this white paper is to help CISOs prepare for and respond to an attack. I explain how important a response policy is, along with having offline backups and a recovery assessment. Through writing this, I learned how to research using government sources, build an ethical argument, and follow established protocols.</p>
+<p>This was an individual project, and I didn't revise anything before submitting it to this portfolio.</p></div>
 <div class="artifact-head"><h2>Ransom Response: How Organizations Should Treat Paying Ransoms as a Last Resort</h2><p>White paper · Samuel Oates</p></div>
 <div class="prose"><p>A problem many companies and organizations are facing in today’s tech world is the issue of ransomware attacks and extortion. The decision to be made is whether to pay an attack actor to restore access to data or systems. To pay an attack actor in hopes to prevent release of compromised data is a dangerous game to play. Ransomware today is often carried out by attackers gaining access to a company&#x27;s data or systems then extorting them to have them reinstated. These attacks can have major consequences for all companies and organizations involved in one of these attacks. Ransomware attacks can often cause operational downtime which can lead to loss of life when it comes to hospitals. System or operational downtime can also cause financial loss and hurt an organization&#x27;s reputation. An organization can attempt to restore systems by paying the amount demanded by the attacker, however this encourages future attacks and is not guaranteed to restore systems [1], [2]. I have focused this white paper specifically for Chief Information Security Officers (CISOs). Those are often the people who implement cybersecurity strategies and incident response. Information Security Analysts are also relevant readers, as they are the boots on the ground in these situations. The goal of this paper is to show that companies should choose an incident response method that chooses paying a ransom as a last resort. Exhausting every option before deciding to give into extortion. Companies and organizations should prioritize deterrents, prevention, backups and incident response plans ahead of paying ransoms according to federal agencies [1], [2].</p><p>Ransomware attacks are often staged through several steps. Attack actors will gain access through compromised credentials, vulnerabilities in software, phishing attacks, and many other system weaknesses [1]. Once attackers get a foothold into a system, they often try to find where important information is, and obtain more control over the system before encrypting data or destroying it [5]. If a company&#x27;s data is both encrypted and also stolen this is considered double extortion by CISA [1], [5]. Sometimes they will try to extract data before encrypting. If attackers extract data they are able to threaten to release it. This causes an issue with backups, because backups only restore systems and data, they don’t keep data from being released. It is suggested to not pay a ransom because there is no guarantee your organization will get anything back, and it creates an incentive for the actors to target more victims [2]. It is important for CISOs to understand that paying ransoms are in no way like regular commercial transactions. There is no way to ensure you will get what you pay for. And in the event you do, there is a chance copies of sensitive information have been made and can be used against you. Payment should not be used as a method for restoring a network. It is a last resort that will have lasting consequences. According to the FBI paying the ransom does not carry any guarantees and does not suggest a ransom is ever paid [2]. The decision to pay is a short term solution which can have long lasting negative impacts.</p><p>The important difference between choosing to pay a ransom or not comes down to a company&#x27;s ability to recover and restore what has been compromised. Having backups of data is one of the easier ways to recover data encrypted by an attack actor. The NIST suggests companies keep backups for systems and data recovery [3]. It is recommended that you test and maintain these backups often, and these can be used for other destructive circumstances you may encounter with attackers [3]. It is also important to keep backups separate from your current system and safe from attackers, otherwise the backups won’t be useful at all in an attack that compromises them [1], [2]. The FBI also recommends backups as a way to prevent ransomware attacks as well as being in compliance and ensuring vulnerabilities are patched. Countering ransomware attacks is a preemptive move not an incident response. There isn’t a lot you can do after a ransomware attack if you did not prepare beforehand.</p><p>Attacks can find their way into systems through vulnerabilities and third party services that have been compromised [1]. After an attack data needs to be restored accurately. Malware also needs to be removed to ensure the future integrity of systems and information [3]. Being able to quickly use backups to restore systems is also critical for response [3].</p><p>An argument can be made to pay a ransom, as it can be seen as a way to reduce immediate damage and loss. Depending on the company and organization, loss of systems or data can be detrimental. If you fail to prepare ahead of time paying a ransom may seem like an easy way out of a horrible situation. According to the FBI, paying ransoms will often cost more than the damage done by the attack. At first it will look like paying the ransom is the cheapest option. However, if you decide to pay the ransom your organization will still need to investigate and remediate any damage. There will be reputational damage, regulatory obligations as well as possible productivity issues if you pay a ransom. All of this adds up. Essentially payment does not ensure there won’t be other costs associated with the attack like recovery costs. Systems may need to be heavily tested and possibly rebuilt because of one ransomware attack which could have jeopardized the entire system. CISOs should weigh the costs of the ransom and aftermath of the attack against the cost of downtime and system rebuilding.</p><p>There is also the legal problem of paying ransoms. If an attacker is a sanctioned person or entity there can be consequences for paying the ransom [4]. Compliance with legal and regulatory rules is incredibly important for paying ransoms. It is best to consult professionals to see if paying is even an option in this area.</p><p>There is also an ethical problem when it comes to paying ransoms. The big question to consider is whether paying ransoms and criminal organizations for their attacks encourages this behaviour and future attacks. Even if weighing the costs of paying the ransom and recovering from it versus trying to restore systems through your own means is worth it, you and paying into a system that causes more harm than good. The funds generated from ransoms could also be going to other criminal activities. So then there are consequences further down the road from one organization deciding to pay a ransom. CISOs cannot just ignore these ethical concerns. Though not every ransom is equally bad. In some scenarios it could be considered to pay a ransom even with these ethical problems. Although this should only be done after exhausting every other pathway and in excruciating circumstances.</p><p>Now that we have covered the details of the problem and considerations we can dive into what is recommended when it comes to this problem as a whole. First, CISOs should establish a strong incident response policy in advance of an attack. In this response policy it should lay out everything the company or organization should try before resorting to paying a ransom. Before an attack companies and organizations should fight against how ransomware attacks start. Vulnerabilities in software and in people. Ensuring people are trained to not fall for phishing attacks as well as other social engineering tactics. As well as having backups of important systems and information. Once an attack occurs, you should isolate affected systems to ensure the attackers don’t get access to more than what they already have. It is recommended to report ransomware attacks and collect any evidence of them. Companies and organizations should also look to get the appropriate authorities involved whether it’s local law enforcement or the FBI. After making the proper authorities aware you can start assessing your options to recover without paying the ransom. First figure out the integrity of your backups. Make sure they are unaffected by the attack. Understand how long it could take to recover and implement backups as well as what data has been encrypted or destroyed. It is also good to figure out if the data or any sensitive or secretive information was exported. It is also important to calculate consequences of the downtime both operational and financially. It should also be taken into account whether your critical services or human lives are at stake if your company is a hospital for example. There are also legal and compliance requirements you must follow. If you determine a recovery is possible from backups or other methods the ransom payment should be denied as an option. If recovery is not possible you should assess the situation to figure out legal issues with paying, and how credible the attackers threats are when it comes to jeopardized systems and data. If a company or organization determines to pay a ransom, this won’t be anywhere close to the end of the road for the incident response. Diagnosing systems and vulnerabilities should be the first priority as well as communication, compliance and making employees and customers aware of the situation.</p><p>Ransomware stresses organizations in many ways normal malware doesn’t. There is legal and ethical complexity, uncertainty and extreme consequences beyond normal attacks. Paying ransoms can easily be seen as the easy way out, however, this can often be the most detrimental to an organization. The idea of this white paper is to show that paying ransoms is an absolute last resort. There are 100 steps to take before paying a ransom, whether its preparation or active response. There are few times where paying a ransom is needed. I hope however, CISOs reading this paper can implement the right policies to make sure paying a ransom is never needed.</p><h4>References</h4><p class="ref">[1] Cybersecurity and Infrastructure Security Agency (CISA), Federal Bureau of Investigation (FBI), National Security Agency (NSA), and Multi-State Information Sharing &amp; Analysis Center (MS-ISAC), “#StopRansomware Guide,” CISA, 2023. [Online]. Available: <a href="https://www.cisa.gov/stopransomware/ransomware-guide">https://www.cisa.gov/stopransomware/ransomware-guide</a>. [Accessed: Sep. 13, 2026].</p><p class="ref">[2] Federal Bureau of Investigation, “Ransomware,” FBI. [Online]. Available: <a href="https://www.fbi.gov/how-we-can-help-you/common-frauds-and-scams/ransomware">https://www.fbi.gov/how-we-can-help-you/common-frauds-and-scams/ransomware</a>. [Accessed: Sep. 13, 2026].</p><p class="ref">[3] T. McBride, M. Ekstrom, L. N. Lusty, J. T. Sexton, and A. Townsend, “Data Integrity: Recovering from Ransomware and Other Destructive Events,” NIST Special Publication 1800-11, National Institute of Standards and Technology, Sep. 2020. [Online]. Available: <a href="https://csrc.nist.gov/pubs/sp/1800/11/final">https://csrc.nist.gov/pubs/sp/1800/11/final</a>. [Accessed: Sep. 13, 2026].</p><p class="ref">[4] U.S. Department of the Treasury, Office of Foreign Assets Control, “Updated Advisory on Potential Sanctions Risks for Facilitating Ransomware Payments,” Sep. 21, 2021. [Online]. Available: <a href="https://ofac.treasury.gov/media/912981/download?inline">https://ofac.treasury.gov/media/912981/download?inline</a>. [Accessed: Sep. 13, 2026].</p><p class="ref">[5] Cybersecurity and Infrastructure Security Agency (CISA), Federal Bureau of Investigation (FBI), and Australian Signals Directorate’s Australian Cyber Security Centre (ASD’s ACSC), “#StopRansomware: Play Ransomware,” updated Jun. 4, 2025. [Online]. Available: <a href="https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-352a">https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-352a</a>. [Accessed: Sep. 13, 2026].</p></div>
 </div>
@@ -162,426 +152,250 @@ blockquote{margin:16px 0;padding:10px 16px;border-left:4px solid var(--slate);ba
 <h1 id="doc-h">Technical Documentation</h1>
 <p class="lede">Project 2: Digital Technical Documentation</p>
 <div class="ctx"><span class="badge">Substantially revised artifact</span><h2>Context statement</h2>
-<div class="todo"><strong class="flag">Write in your own words: about 200 to 250 words, using these six headings</strong>
+<dl>
+<dt>What it is</dt><dd>This is a step-by-step guide for installing Wireshark on Windows, capturing web traffic, and understanding the difference between encrypted and unencrypted traffic by comparing HTTP and HTTPS.</dd>
+<dt>Purpose</dt><dd>I wanted to show beginners what encryption hides and what it doesn't, and show them how to capture and analyze traffic.</dd>
+<dt>Audience</dt><dd>Cybersecurity students who have never used Wireshark.</dd>
+<dt>Your role</dt><dd>I completed this project on my own. I wrote the guide and had a peer test it.</dd>
+<dt>Skills demonstrated</dt><dd>I learned how to write a guide, how to have it tested by someone, and how to revise it based on that test.</dd>
+<dt>Revision</dt><dd>I revised a lot from my original submission. My tester got stuck on several parts, so I made the installation steps, how to start a capture, and what an interface is clearer. I added information and notes to confusing parts, like how to verify you completed the steps correctly. I also added details and notes to the Wireshark screenshot to make it clearer how to start a capture and what an interface is.</dd>
+</dl></div>
+<div class="artifact-head"><h2>Wireshark Beginners Guide</h2><p>Capturing and comparing HTTP and HTTPS traffic in Wireshark (Windows) · Samuel Oates</p></div>
+<div class="prose"><p>This guide is for beginners who’ve never used Wireshark but have
+basic computer skills. I will guide you through capturing traffic, and
+comparing encrypted and unencrypted websites.<br />
+<br />
+<strong>Before You Begin:</strong></p>
+<p>You will need:</p>
 <ul>
-<li><b>What it is:</b> an eight-part, step-by-step guide to installing Wireshark on Windows, capturing your own web traffic, and comparing HTTP with HTTPS.</li>
-<li><b>Purpose:</b> let a beginner see for themselves what encryption hides, and finish with a saved, verified capture file.</li>
-<li><b>Audience:</b> beginning cybersecurity students who have never used Wireshark.</li>
-<li><b>Your role:</b> individual. You did the captures, wrote the guide, ran the user test, and revised it.</li>
-<li><b>Skills:</b> procedural writing, usability testing, information design (diagram, annotated screenshot, tables), accessibility (alt text, real headings, not relying on color), technical accuracy.</li>
-<li><b>Revision (the required substantial revision):</b> the graded Week 6 prototype was seven run-on steps. A first-time tester got stuck on what an interface is, where to find it, how to start a capture, and how to tell they were done. You added key terms, an annotated screenshot, a window diagram, an installer table, checkpoints, and a two-check finish, and fixed a mistyped filter and an outdated version number.</li>
-</ul></div></div>
-<div class="artifact-head"><h2>Seeing HTTP vs. HTTPS with Wireshark</h2><p>A beginner's guide for Windows · Samuel Oates</p></div>
-<div class="todo"><strong class="flag">Replace when ready</strong>This is the revised guide as of tonight. Send me your own-words version and I'll swap it in.</div>
-<div class="prose"><p>This guide walks you through installing Wireshark, recording your own
-web traffic, and comparing an unencrypted website (HTTP) with an
-encrypted one (HTTPS). By the end, you will have a saved capture file
-that shows what an observer on your network can and cannot see when you
-browse.</p>
-<h3>Before You Begin</h3>
-<h4>Who this guide is for</h4>
-<p>Beginning cybersecurity students who have never used Wireshark. You
-do not need any networking background. Every term you need is defined in
-<strong>Key terms</strong> below.</p>
-<h4>What you need</h4>
-<ul>
-<li><p>A 64-bit Windows 10 or Windows 11 computer</p></li>
-<li><p>Administrator access to that computer (Windows will ask you to
-approve the install)</p></li>
-<li><p>An internet connection and any web browser (Chrome, Edge, or
-Firefox)</p></li>
-<li><p>About 30 minutes</p></li>
-<li><p><strong>Permission to capture on your network.</strong> Capture
-only on your home network or another network you are allowed to monitor.
-Many school and workplace networks prohibit packet capture.</p></li>
+<li><blockquote>
+<p>Windows computer (this is a windows guide)</p>
+</blockquote></li>
+<li><blockquote>
+<p>An internet connection</p>
+</blockquote></li>
+<li><blockquote>
+<p>Any browser</p>
+</blockquote></li>
 </ul>
-<h4>Key terms</h4>
-<div class="scroll"><table>
-
-<thead>
-<tr>
-<th><strong>Term</strong></th>
-<th><strong>What it means in this guide</strong></th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Packet</td>
-<td>A small chunk of data your computer sends or receives. Loading one
-web page creates hundreds of packets.</td>
-</tr>
-<tr>
-<td>Network interface</td>
-<td>The connection your computer uses to reach the network, usually
-<strong>Wi-Fi</strong> or a wired <strong>Ethernet</strong> cable.
-Wireshark listens on one interface at a time, so you must pick the one
-you are actually using.</td>
-</tr>
-<tr>
-<td>Capture</td>
-<td>A recording of the packets passing through an interface. You start
-it, browse, then stop it.</td>
-</tr>
-<tr>
-<td>Display filter</td>
-<td>Text you type into Wireshark to show only matching packets.
-Filtering hides the other packets; it does not delete them.</td>
-</tr>
-<tr>
-<td>HTTP</td>
-<td>The original web protocol. It is <strong>not encrypted</strong>, so
-anyone who can see the traffic can read it.</td>
-</tr>
-<tr>
-<td>HTTPS / TLS</td>
-<td>HTTP wrapped in TLS (Transport Layer Security) encryption. The
-contents are unreadable to observers.</td>
-</tr>
-<tr>
-<td>Client Hello</td>
-<td>The first message your browser sends when it opens an HTTPS
-connection. It includes the website’s name in plain text.</td>
-</tr>
-</tbody>
-</table></div>
-<h4>The Wireshark window at a
-glance</h4>
-<p>You will use the parts of the window labeled below throughout the
-guide. Come back to this diagram whenever a step mentions a part of the
-window.</p>
-<p><img src="img/wireshark-window-diagram.png" alt="Simplified diagram of the Wireshark main window, top to bottom: A, the toolbar with the blue shark-fin Start button and red square Stop button at the left; B, the display filter bar; C, the packet list, with one row per packet and columns for No., Time, Source, Destination, Protocol, and Info; D, the packet details pane, where you click arrows to expand sections such as Hypertext Transfer Protocol; E, the packet bytes pane; F, the status bar showing packet counts." loading="lazy"></p>
-<p><em>Figure 1. Simplified diagram of the Wireshark window. A: toolbar
-with the blue shark-fin Start button and red square Stop button. B:
-display filter bar. C: packet list. D: packet details. E: packet bytes
-(not used in this guide). F: status bar with packet counts.</em></p>
-<h3>Part 1: Install Wireshark</h3>
+<h3>Step 1: Download Wireshark
+(Windows)</h3>
 <ol type="1">
-<li><p>Open your browser and go to the <a
-href="https://www.wireshark.org/download.html">Wireshark download
-page</a> (https://www.wireshark.org/download.html).</p></li>
-<li><p>Under the <strong>Stable Release</strong> heading, click
-<strong>Windows x64 Installer</strong>. The version number changes often
-(it was 5.0.0 when this guide was written). Always choose the stable
-release, not a development release.</p></li>
-<li><p>If a window asks you to donate, click <strong>No thanks, just
-download</strong>. The download starts.</p></li>
-<li><p>Open the downloaded file. Its name starts with Wireshark- and
-ends with .exe. You can open it from your browser’s downloads list or
-from your <strong>Downloads</strong> folder.</p></li>
-<li><p>When Windows asks <strong>Do you want to allow this app to make
-changes to your device?</strong>, click <strong>Yes</strong>.</p></li>
-<li><p>Work through the installer screens using the table below. Keep
-the default settings unless the table says otherwise.</p></li>
+<li><blockquote>
+<p>Open up your browser and type in <a
+href="https://www.wireshark.org/"><u>https://www.wireshark.org/</u></a>.</p>
+</blockquote></li>
+<li><blockquote>
+<p>Click the blue download on the front page. It’ll send you to a list
+of downloads under a header labeled <strong>Stable Release</strong>. The
+version might be different, but make sure to download the stable
+release.</p>
+</blockquote></li>
+<li><blockquote>
+<p>Then click <strong>Windows x64 Installer</strong>.</p>
+</blockquote></li>
+<li><blockquote>
+<p>Go to your <strong>Downloads</strong> folder or the downloads tab in
+your browser and open the .exe file that was downloaded.</p>
+</blockquote></li>
+<li><blockquote>
+<p><strong>Do you want to allow this app to make changes to your
+device?</strong> Click <strong>Yes</strong>.</p>
+</blockquote></li>
+<li><blockquote>
+<p>It’ll open up a license agreement and you can click
+<strong>Noted</strong>, then keep clicking <strong>Next</strong> until
+it says <strong>Install</strong>.</p>
+</blockquote></li>
+<li><blockquote>
+<p>Click <strong>Install</strong> and wait for it to download.</p>
+</blockquote></li>
+<li><blockquote>
+<p>Another license agreement may pop up while it downloads. Click
+<strong>I Agree</strong> and then <strong>Install</strong>.</p>
+</blockquote></li>
+<li><blockquote>
+<p>Then click <strong>Next</strong> once it’s available to click. Then
+<strong>Finish</strong>.</p>
+</blockquote></li>
+<li><blockquote>
+<p>It will ask you to reboot your computer for it to download. Click the
+<strong>Reboot now</strong> option, then <strong>Finish</strong>.</p>
+</blockquote></li>
 </ol>
-<blockquote>
-<p><strong>Note:</strong> Not sure whether your PC is x64? Open
-<strong>Settings &gt; System &gt; About</strong> and look at
-<strong>System type</strong>. Most PCs say “64-bit operating system,
-x64-based processor.” If yours says “ARM-based processor,” choose
-<strong>Windows Arm64 Installer</strong> instead.</p>
-</blockquote>
-<div class="scroll"><table>
-
-<thead>
-<tr>
-<th><strong>Installer screen you see</strong></th>
-<th><strong>What to do</strong></th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Welcome to Wireshark Setup</td>
-<td>Click <strong>Next</strong>.</td>
-</tr>
-<tr>
-<td>License Agreement</td>
-<td>Click <strong>Noted</strong>. (Wireshark uses this button instead of
-“I Agree.”)</td>
-</tr>
-<tr>
-<td>Choose Components, Additional Tasks, Install Location</td>
-<td>Leave the defaults. Click <strong>Next</strong> on each.</td>
-</tr>
-<tr>
-<td>Packet Capture</td>
-<td>Make sure <strong>Install Npcap</strong> is checked, then click
-<strong>Next</strong>. Wireshark cannot capture traffic without
-Npcap.</td>
-</tr>
-<tr>
-<td>USB Capture</td>
-<td>Leave it unchecked. Click <strong>Install</strong>.</td>
-</tr>
-<tr>
-<td>Npcap License Agreement (a second, separate window)</td>
-<td>Click <strong>I Agree</strong>.</td>
-</tr>
-<tr>
-<td>Npcap Installation Options</td>
-<td>Leave the defaults. Click <strong>Install</strong>.</td>
-</tr>
-<tr>
-<td>Npcap Installation Complete</td>
-<td>Click <strong>Next</strong>, then <strong>Finish</strong>. You
-return to the Wireshark installer.</td>
-</tr>
-<tr>
-<td>Installation Complete</td>
-<td>Click <strong>Next</strong>, then <strong>Finish</strong>. If the
-installer asks to restart, choose <strong>Reboot now</strong> and click
-<strong>Finish</strong>.</td>
-</tr>
-</tbody>
-</table></div>
-<p><em>Screen names can differ slightly between versions. If you see a
-screen that is not listed, keep the default settings and click
-Next.</em></p>
-<blockquote>
-<p><strong>Checkpoint:</strong> Open the Start menu and launch
-<strong>Wireshark</strong>. You should see the Welcome screen with a
-<strong>Capture</strong> heading and a list of network connections under
-it (Figure 2).</p>
-</blockquote>
-<h3>Part 2: Choose Your
-Network Interface</h3>
-<p>Wireshark can only record traffic on the interface you choose. If you
-choose the wrong one, your capture will be empty. The list of interfaces
-is on the Welcome screen, directly under the <strong>Capture</strong>
-heading.</p>
-<p><img src="img/wireshark-interface-list.png" alt="Screenshot of the Wireshark Welcome screen. Under the Capture heading is a list of interfaces: Ethernet 4, Ethernet 3, Adapter for loopback traffic capture, three Local Area Connection entries, three OpenVPN entries, and Event Tracing for Windows. Callout 1 marks the list of interface names. Callout 2 marks the activity graph to the right of Ethernet 3, which shows a steadily moving line, making Ethernet 3 the correct choice on this computer." loading="lazy"></p>
-<p><em>Figure 2. The interface list on the Welcome screen (shown on a
-wired computer). Callout 1 marks the interface names; callout 2 marks
-the activity graph for Ethernet 3, the busiest real connection and the
-correct choice here. Your list will have different names.</em></p>
+<h3>Step 2: Capture Traffic</h3>
+<h4>Choose a network interface</h4>
+<p>Note: Before you begin, if you use a VPN it must be off for this to
+work</p>
 <ol type="1">
-<li><p><strong>Close every browser window</strong> and any other apps
-that use the internet. This keeps the capture small, and it makes sure
-your browser starts fresh connections in Part 3.</p></li>
-<li><p>In Wireshark, find the list of interfaces under the
-<strong>Capture</strong> heading (Figure 2, callout 1).</p></li>
-<li><p>Decide which kind of connection you are using. If the network
-icon in your Windows taskbar shows <strong>Wi-Fi bars</strong>, look for
-an entry named <strong>Wi-Fi</strong>. If it shows a <strong>monitor
-with a cable</strong>, look for an entry named
-<strong>Ethernet</strong>.</p></li>
-<li><p>If you see more than one Wi-Fi or Ethernet entry, choose the one
-whose activity graph is moving (Figure 2, callout 2). A flat line or no
-line means no traffic.</p></li>
+<li><blockquote>
+<p>Close all your browsers and apps.</p>
+</blockquote></li>
+<li><blockquote>
+<p>Then open Wireshark, and you will see a list network interfaces under
+the Capture heading. An interface is what your computer will use to send
+and receive packets. You must choose an interface to start capturing.
+Essentially an interface is the connection your computer makes with the
+internet as a whole. You must choose an interface to start listening to
+your connection and to capture the packets sent and received.</p>
+</blockquote></li>
+<li><blockquote>
+<p>If you are on Wi-Fi, then your interface should say
+<strong>Wi-Fi</strong>. I am on Ethernet, so I have an
+<strong>Ethernet</strong> interface.</p>
+</blockquote></li>
+<li><blockquote>
+<p>If you have two <strong>Wi-Fi</strong> or two
+<strong>Ethernet</strong> interfaces, pick the option with the most
+activity on the graph next to it. For example, in Figure 1 the correct
+choice is <strong>Ethernet 3</strong>.</p>
+</blockquote></li>
 </ol>
-<blockquote>
-<p><strong>Note:</strong> Ignore entries named <strong>Adapter for
-loopback traffic capture</strong>, <strong>Local Area
-Connection</strong>*, anything with <strong>VPN</strong> in the name,
-and <strong>Event Tracing for Windows</strong>. Loopback traffic often
-shows a busy graph, as in Figure 2, but it is your computer talking to
-itself, not to the internet.</p>
-</blockquote>
-<h3>Part 3: Start a
-Capture and Visit Two Websites</h3>
+<p><img src="img/wireshark-interface-list.png" alt="Screenshot of the Wireshark Welcome screen. Under the Capture heading is a list of interfaces: Ethernet 4, Ethernet 3, Adapter for loopback traffic capture, three Local Area Connection entries, three OpenVPN entries, and Event Tracing for Windows. Callout 1 marks the list of interface names. Callout 2 marks the activity graph beside Ethernet 3, which shows the most activity, making Ethernet 3 the correct choice." loading="lazy"></p>
+<p><em>Figure 1. The interface list on the Wireshark Welcome screen.
+Highlight 1 marks the interfaces; highlight 2 marks the activity graph
+for Ethernet 3, the correct choice on this computer.</em></p>
+<h4>Start capturing and
+visit two websites</h4>
 <ol type="1">
-<li><p><strong>Double-click the name of your interface</strong> (for
-example, <strong>Wi-Fi</strong>). The capture starts immediately. Or:
-click the interface once to highlight it, then click the blue shark-fin
-<strong>Start</strong> button at the left end of the toolbar (Figure 1,
-A).</p></li>
-<li><p>Confirm the capture is running: new rows scroll into the packet
-list (Figure 1, C), and the <strong>Packets</strong> count in the status
-bar (Figure 1, F) keeps rising. If nothing appears after about 10
-seconds, see <strong>Troubleshooting</strong>.</p></li>
-<li><p>Open your browser. In the address bar, type the full address
-http://httpforever.com, including http://, and press
-<strong>Enter</strong>. Typing http:// stops the browser from switching
-to a secure connection. If the browser shows a security warning, choose
-the option to continue; this is a safe test site that intentionally does
-not use encryption.</p></li>
-<li><p>After the page loads, type https://wikipedia.org in the address
-bar and press <strong>Enter</strong>.</p></li>
-<li><p>Go back to Wireshark and click the red square
-<strong>Stop</strong> button on the toolbar (Figure 1, A).</p></li>
+<li><blockquote>
+<p><strong>Double-click</strong> on the network interface. Wireshark
+will automatically start capturing packets. You will know this worked if
+you see a row of packings scrolling on your screen. Also the packet
+count at the bottom will go up as time passes.</p>
+</blockquote></li>
+<li><blockquote>
+<p>Open your browser of choice, and type this into the address bar:
+httpforever.com</p>
+</blockquote></li>
+<li><blockquote>
+<p>After the website loads, type wikipedia.org</p>
+</blockquote></li>
+<li><blockquote>
+<p>Go back to the Wireshark application and stop capturing by clicking
+the <strong>red square</strong> in the top left corner. New packets will
+stop appearing.</p>
+</blockquote></li>
 </ol>
-<blockquote>
-<p><strong>Checkpoint:</strong> New rows stop appearing in the packet
-list and the <strong>Packets</strong> count in the status bar stops
-changing.</p>
-</blockquote>
-<h3>Part 4: Filter for
-Unencrypted HTTP Traffic</h3>
+<h3>Step 3: Filter Traffic</h3>
 <ol type="1">
-<li><p>Click in the display filter bar labeled <strong>Apply a display
-filter</strong> (Figure 1, B).</p></li>
-<li><p>Type http and press <strong>Enter</strong>.</p></li>
+<li><blockquote>
+<p>Type http in the display filter bar to filter the insecure packets
+captured.</p>
+</blockquote></li>
 </ol>
-<blockquote>
-<p><strong>Checkpoint:</strong> The filter bar turns green, every row in
-the <strong>Protocol</strong> column says HTTP, and the status bar shows
-a smaller <strong>Displayed</strong> count. If the bar turns red, the
-filter has a typo; check the spelling and press <strong>Enter</strong>
-again.</p>
-</blockquote>
-<h3>Part 5: Read an HTTP Request</h3>
+<h3>Step 4: Analyze HTTP Traffic</h3>
 <ol type="1">
-<li><p>In the packet list, find a row whose <strong>Info</strong> column
-begins with <strong>GET</strong>, such as GET / HTTP/1.1. Click that row
-once.</p></li>
-<li><p>In the packet details pane (Figure 1, D), click the arrow next to
-<strong>Hypertext Transfer Protocol</strong> to expand it.</p></li>
-<li><p>Read the first few lines under it. You should see lines similar
-to these:</p></li>
+<li><blockquote>
+<p>After filtering for HTTP packets, double-click on any packet that has
+<strong>GET</strong> in the Info column. For example, GET / HTTP/1.1</p>
+</blockquote></li>
+<li><blockquote>
+<p>Expand the section <strong>Hypertext Transfer Protocol</strong>.</p>
+</blockquote></li>
+<li><blockquote>
+<p>Read the lines under it. In the first few lines it should say:</p>
+</blockquote></li>
 </ol>
 <blockquote>
 <p>Host: httpforever.com\r\n</p>
-<p>User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) ...</p>
+<p>User-Agent: Mozilla/5.0 ...</p>
 </blockquote>
-<p>Host is the website you requested. User-Agent describes your browser
-and operating system; the exact text depends on your browser. The \r\n
-at the end of each line is a marker that means “end of line” and can be
-ignored.</p>
-<p><strong>Why this matters:</strong> Wireshark can show these details
-because HTTP is not encrypted. Anyone positioned between you and the
-website, such as someone on the same public Wi-Fi, could read the same
-information, including which page you asked for.</p>
-<h3>Part 6: Compare
-with Encrypted HTTPS Traffic</h3>
+<h3>Step 5: Analyze HTTPS Traffic</h3>
 <ol type="1">
-<li><p>Delete the text in the filter bar, type tls.handshake.type == 1,
-and press <strong>Enter</strong>. This filter shows only Client Hello
-packets.</p></li>
-<li><p>Find the row whose <strong>Info</strong> column reads
-<strong>Client Hello (SNI=wikipedia.org)</strong> or <strong>Client
-Hello (SNI=www.wikipedia.org)</strong>. The <strong>Protocol</strong>
-column usually says <strong>TLSv1.3</strong>.</p></li>
-<li><p>Change the filter to tls and press <strong>Enter</strong>. This
-shows all TLS packets, not just Client Hellos.</p></li>
-<li><p>Click any row whose <strong>Info</strong> column says
-<strong>Application Data</strong>.</p></li>
-<li><p>In the packet details pane, expand <strong>Transport Layer
-Security</strong>. Instead of readable lines like the ones in Part 5,
-you see <strong>Encrypted Application Data</strong> followed by a string
-of unreadable characters.</p></li>
+<li><blockquote>
+<p>Clear the filter bar and type tls.handshake.type == 1 and press
+<strong>Enter</strong>. This filter shows Client Hello packets, which
+are the first packet sent by your browser when starting a secure
+connection to a website.</p>
+</blockquote></li>
+<li><blockquote>
+<p>The Info column will be <strong>Client Hello
+(SNI=wikipedia.org)</strong>. The Protocol will be
+<strong>TLSv1.3</strong>.</p>
+</blockquote></li>
+<li><blockquote>
+<p>Now change the filter to tls. This will show all encrypted packets
+and not just Client Hello packets.</p>
+</blockquote></li>
+<li><blockquote>
+<p>Click any packet that says <strong>Application Data</strong> in the
+Info section of the packet.</p>
+</blockquote></li>
+<li><blockquote>
+<p>Open up the dropdown below <strong>Transport Layer Security</strong>.
+Instead of seeing your browser info and the website you are trying to
+access, it shows <strong>Encrypted Application Data</strong>
+instead.</p>
+</blockquote></li>
 </ol>
-<p>The Client Hello names the site in plain text through a field called
-<strong>SNI (Server Name Indication)</strong>, so the server knows which
-website you want. Everything after that is encrypted. The table
-summarizes what an observer could see:</p>
-<div class="scroll"><table>
-
-<thead>
-<tr>
-<th><strong>What an observer can see</strong></th>
-<th><strong>HTTP (httpforever.com)</strong></th>
-<th><strong>HTTPS (wikipedia.org)</strong></th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Which website you visited</td>
-<td>Yes</td>
-<td>Yes (from the SNI)</td>
-</tr>
-<tr>
-<td>Which page you requested</td>
-<td>Yes</td>
-<td>No</td>
-</tr>
-<tr>
-<td>Your browser details (User-Agent)</td>
-<td>Yes</td>
-<td>No</td>
-</tr>
-<tr>
-<td>The page content</td>
-<td>Yes</td>
-<td>No</td>
-</tr>
-</tbody>
-</table></div>
-<h3>Part 7: Save Your Capture</h3>
+<h3>Step 6: Save Capture</h3>
 <ol type="1">
-<li><p>Click <strong>File &gt; Save As</strong>.</p></li>
-<li><p>Choose a folder you can find again, such as
-<strong>Documents</strong>.</p></li>
-<li><p>In <strong>File name</strong>, type http-vs-https. Leave the file
-type as <strong>pcapng</strong>.</p></li>
-<li><p>Click <strong>Save</strong>. Wireshark saves every captured
-packet, even ones hidden by the current filter.</p></li>
+<li><blockquote>
+<p>Click <strong>File</strong> in the top left corner of the
+application, then <strong>Save As</strong>.</p>
+</blockquote></li>
+<li><blockquote>
+<p>Type a file name for your saved capture.</p>
+</blockquote></li>
+<li><blockquote>
+<p>Pick a folder in your file explorer to save. Then click
+<strong>Save</strong>.</p>
+</blockquote></li>
 </ol>
-<blockquote>
-<p><strong>Checkpoint:</strong> The Wireshark title bar now shows
-http-vs-https.pcapng.</p>
-</blockquote>
-<h3>Part 8: Confirm You
-Finished Successfully</h3>
-<p>Reopen your saved file and run two checks. The results appear in the
-<strong>Info</strong> column of the packet list (Figure 1, C).</p>
+<h3>Step 7: Check Your Results</h3>
 <ol type="1">
-<li><p>Close Wireshark.</p></li>
-<li><p>In File Explorer, open the folder you chose and double-click
-http-vs-https.pcapng. Wireshark opens with your capture.</p></li>
-<li><p>Run both checks in the table below. For each one, type the filter
-into the filter bar, press <strong>Enter</strong>, and look in the
-<strong>Info</strong> column.</p></li>
+<li><blockquote>
+<p>Close Wireshark, and either double-click the saved capture file, or
+open Wireshark and click <strong>File</strong>, then
+<strong>Open</strong>, and select the saved capture.</p>
+</blockquote></li>
+<li><blockquote>
+<p>Filter http and look in the info column. There should be a row that
+says GET/HTTP/1.1, click it and in the details of it there should be a
+line that says Host: httpforever.com</p>
+</blockquote></li>
+<li><blockquote>
+<p>Then filter for tls.handshake.type == 1 and look in the info column
+again. It should say Client Hello (SNI=<a
+href="http://wikipedia.org"><u>wikipedia.org</u></a>) or something like
+that.</p>
+</blockquote></li>
+<li><blockquote>
+<p>If these both worked then you have successfully completed the
+guide!</p>
+</blockquote></li>
 </ol>
-<div class="scroll"><table>
-
-<thead>
-<tr>
-<th><strong>Check</strong></th>
-<th><strong>Type this filter</strong></th>
-<th><strong>You should see in the Info column</strong></th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>1. HTTP request</td>
-<td>http.request</td>
-<td>At least one row reading GET / HTTP/1.1. Click it and expand
-<strong>Hypertext Transfer Protocol</strong> to confirm Host:
-httpforever.com.</td>
-</tr>
-<tr>
-<td>2. HTTPS connection</td>
-<td>tls.handshake.type == 1</td>
-<td>A row reading <strong>Client Hello (SNI=wikipedia.org)</strong> or
-<strong>(SNI=www.wikipedia.org)</strong>.</td>
-</tr>
-</tbody>
-</table></div>
-<blockquote>
-<p><strong>You are done when both checks find a match.</strong> If
-either check shows no rows, see <strong>Troubleshooting</strong>, then
-repeat Parts 3 through 8 with a new capture.</p>
-</blockquote>
-<h3>Filter Quick Reference</h3>
+<h3>Filters</h3>
 <div class="scroll"><table>
 
 <thead>
 <tr>
 <th><strong>Filter</strong></th>
-<th><strong>Shows</strong></th>
+<th><strong>What it shows</strong></th>
+</tr>
+<tr>
+<th>http</th>
+<th>All unencrypted traffic</th>
+</tr>
+<tr>
+<th>http.request</th>
+<th>All packets where your browser has sent a request</th>
+</tr>
+<tr>
+<th>tls</th>
+<th>All encrypted traffic</th>
+</tr>
+<tr>
+<th>tls.handshake.type == 1</th>
+<th>All Client Hello packets</th>
+</tr>
+<tr>
+<th>dns</th>
+<th>Website address searches made before you connect to them</th>
 </tr>
 </thead>
 <tbody>
-<tr>
-<td>http</td>
-<td>All unencrypted web traffic</td>
-</tr>
-<tr>
-<td>http.request</td>
-<td>Only requests your browser sent (for example, GET)</td>
-</tr>
-<tr>
-<td>tls</td>
-<td>All encrypted (TLS) traffic</td>
-</tr>
-<tr>
-<td>tls.handshake.type == 1</td>
-<td>Only Client Hello packets, which name the site you connected to</td>
-</tr>
-<tr>
-<td>dns</td>
-<td>Lookups your computer made to find website addresses before
-connecting</td>
-</tr>
 </tbody>
 </table></div>
 <h3>Troubleshooting</h3>
@@ -590,56 +404,34 @@ connecting</td>
 <thead>
 <tr>
 <th><strong>Problem</strong></th>
-<th><strong>Likely cause</strong></th>
-<th><strong>Fix</strong></th>
+<th><strong>What to do</strong></th>
+</tr>
+<tr>
+<th>After clicking an interface, there are no packets or very few
+packets showing up in the display.</th>
+<th>You most likely clicked the wrong interface. Press stop capture (the
+<strong>red square</strong>, top left corner), then go to
+<strong>File</strong> and click <strong>Close</strong>. It will ask you
+if you would like to save the capture; press no. Pick an interface with
+a lot of activity on the graph next to it.</th>
+</tr>
+<tr>
+<th>The browser shows a warning when going to httpforever.com.</th>
+<th>It may say this because the site is not secure. The website is safe
+to visit and is a test site. Click the option to continue to the
+website.</th>
+</tr>
+<tr>
+<th>There is no Client Hello for Wikipedia.</th>
+<th>It’s most likely because you opened Wikipedia before starting the
+packet capture. Close your browser completely, then start a new capture,
+open your browser, and go to wikipedia.org. This will fix it. If you
+refresh the page instead of closing your browser, it will not resend a
+Client Hello packet, and there won’t be a Client Hello packet for
+Wikipedia.</th>
 </tr>
 </thead>
 <tbody>
-<tr>
-<td>No packets, or only a few, appear after starting the capture.</td>
-<td>You chose the wrong interface.</td>
-<td>Click <strong>Stop</strong>, then <strong>File &gt; Close</strong>.
-When asked about saving, choose the option that does not save. Repeat
-Part 2 and pick the interface with a moving activity graph.</td>
-</tr>
-<tr>
-<td>No Wi-Fi or Ethernet entry appears in the interface list.</td>
-<td>Npcap was not installed.</td>
-<td>Run the Wireshark installer again and make sure <strong>Install
-Npcap</strong> is checked on the Packet Capture screen.</td>
-</tr>
-<tr>
-<td>The browser shows a “not secure” warning for httpforever.com.</td>
-<td>The site intentionally uses unencrypted HTTP.</td>
-<td>Choose the option to continue to the site. It is a safe test
-site.</td>
-</tr>
-<tr>
-<td>The http filter shows no rows.</td>
-<td>Your browser switched httpforever.com to HTTPS.</td>
-<td>Start a new capture and type the full address
-http://httpforever.com, including http://.</td>
-</tr>
-<tr>
-<td>No Client Hello for Wikipedia.</td>
-<td>Wikipedia was already open before the capture began. Refreshing
-reuses the existing connection, so no new Client Hello is sent.</td>
-<td>Close every browser window, start a new capture, then open the
-browser and go to https://wikipedia.org.</td>
-</tr>
-<tr>
-<td>The Client Hello row’s Protocol column says <strong>QUIC</strong>
-instead of TLS.</td>
-<td>Your browser used the newer HTTP/3 protocol.</td>
-<td>Nothing to fix. QUIC also uses TLS encryption, and the row still
-counts for Check 2.</td>
-</tr>
-<tr>
-<td>The filter bar turns red.</td>
-<td>The filter has a typo.</td>
-<td>Check the spelling, the periods, and the two equals signs in ==
-1.</td>
-</tr>
 </tbody>
 </table></div>
 </div>
@@ -651,15 +443,14 @@ counts for Check 2.</td>
 <h1 id="use-h">Usability Report</h1>
 <p class="lede">Project 3: Usability Study and Technical Recommendation Report (team project)</p>
 <div class="ctx"><h2>Context statement</h2>
-<div class="todo"><strong class="flag">Write in your own words: about 150 to 250 words, using these six headings</strong>
-<ul>
-<li><b>What it is:</b> a team usability study and recommendation report on SPOT, the app for AppalCART bus routes in Boone.</li>
-<li><b>Purpose:</b> find out whether riders can plan a trip to an unfamiliar place in SPOT, and recommend fixes in priority order.</li>
-<li><b>Audience:</b> the people who maintain or decide on SPOT, such as AppalCART and its developers; the users studied were Boone residents and App State students.</li>
-<li><b>Your role:</b> name exactly what you did (moderating sessions, writing sections, the data table, recommendations?) and separate it from the team's work.</li>
-<li><b>Skills:</b> usability testing, research questions, careful use of a small sample (3 participants, 5 sessions, 3 of 5 tasks completed), data presentation, prioritized recommendations, collaborative writing.</li>
-<li><b>Revision:</b> for the portfolio, the report's section titles are now real headings, so screen readers and skimmers can move through it. Add anything else you changed.</li>
-</ul></div></div>
+<dl>
+<dt>What it is</dt><dd>This is a usability study and report on SPOT, the app AppalCART uses for bus routes in Boone.</dd>
+<dt>Purpose</dt><dd>We wanted to find out whether riders could plan a trip from point A to point B, with both places unfamiliar to them, using only SPOT.</dd>
+<dt>Audience</dt><dd>People who maintain or make decisions about SPOT, for example the developers and AppalCART leadership. The users studied were App State students and Boone residents.</dd>
+<dt>Your role</dt><dd>Truthfully, I contributed very little to this project; my teammates ran the study and wrote the report.</dd>
+<dt>Skills demonstrated</dt><dd>I learned how to test the usability of a product or app, how to research usability, how to sample participants, and how to present data.</dd>
+<dt>Revision</dt><dd>I didn't revise anything from this project for this portfolio.</dd>
+</dl></div>
 <div class="artifact-head"><h2>SPOT Mobile Application Usability Study and Technical Recommendation Report</h2><p>Final team report · November 8, 2026</p></div>
 <div class="prose">
 
@@ -933,17 +724,250 @@ dependable tool.</p>
 <h1 id="pro-h">Professional Communication</h1>
 <p class="lede">Project 4: Professional Technical Communication Package</p>
 <div class="ctx"><h2>Context statement</h2>
-<div class="todo"><strong class="flag">Write in your own words: about 150 to 250 words, using these six headings</strong>
-<ul>
-<li><b>What it is:</b> a four-part application package: targeted résumé, application message, project spotlight, and a spoken job-talk response.</li>
-<li><b>Purpose:</b> show a hiring team how your coursework and projects fit a specific internship.</li>
-<li><b>Audience:</b> Capital One's campus recruiters and cyber hiring managers for the Cyber Security Internship Program, Summer 2027.</li>
-<li><b>Your role:</b> individual.</li>
-<li><b>Skills:</b> audience analysis of a real posting, professional communication, translating class work into evidence, adapting one experience to four purposes.</li>
-<li><b>Revision:</b> the first draft relied on placeholders. The final uses real evidence from the Wireshark user test and states your role as database team lead.</li>
-</ul></div></div>
+<dl>
+<dt>What it is</dt><dd>This is a four-part application package: a résumé, an application message, a project spotlight, and a response to a common technical interview question.</dd>
+<dt>Purpose</dt><dd>The purpose is to show a hiring team the relevant coursework and projects I have completed.</dd>
+<dt>Audience</dt><dd>Capital One's recruiters for their Cyber Security Internship Program, Summer 2027.</dd>
+<dt>Your role</dt><dd>I completed this on my own; I wasn't part of a team.</dd>
+<dt>Skills demonstrated</dt><dd>I learned how to create a professional résumé and documents that describe my skills and explain how my education and experience translate to an internship.</dd>
+<dt>Revision</dt><dd>I didn't revise this submission for the portfolio.</dd>
+</dl></div>
 <div class="artifact-head"><h2>Professional Technical Communication Package</h2><p>Prepared for the Capital One Cyber Security Internship Program, Summer 2027</p></div>
-<div class="todo"><strong class="flag">Waiting on your final version</strong>Send me your finished Project 4 and I'll add the strongest pieces here: the spotlight and the job talk, plus the résumé without your phone or email.</div>
+<div class="prose">
+
+<h3><strong>1. Targeted Resume</strong></h3>
+<p><strong>Samuel Oates</strong></p>
+<p>Boone, NC</p>
+<p><strong>Education</strong></p>
+<p>Appalachian State University, Boone, NC — B.S. in Computer Science,
+Cybersecurity Minor. Expected graduation: December 2027</p>
+<p><strong>Technical Skills</strong></p>
+<ul>
+<li>
+<p><strong>Programming Languages:</strong> Java, SQL, R, LC-3
+assembly</p>
+</li>
+<li>
+<p><strong>Security and networking:</strong> Wireshark, Kali Linux,</p>
+</li>
+<li>
+<p><strong>Systems:</strong> Linux/Unix Terminal Logisim digital circuit
+design</p>
+</li>
+<li>
+<p><strong>Data:</strong> Database design, ER/EER diagramming,
+statistical analysis in R</p>
+</li>
+</ul>
+<p><strong>Technical Projects</strong></p>
+<p><strong>Wireshark Guide: Comparing HTTP and HTTPS Traffic</strong> ·
+Individual course project, Fall 2026</p>
+<ul>
+<li>
+<p>I made an eight-part guide that can take any beginner with basic
+computer knowledge to installing and using Wireshark. As well as capture
+and read HTTP and HTTPS packets and save them. Comparing HTTP to HTTPS
+encryption.</p>
+</li>
+<li>
+<p>I ran a usability test with someone who has never heard of Wireshark.
+I recorded their response, feedback and what challenges they had with
+the guide.</p>
+</li>
+<li>
+<p>I then revised the guide I wrote based on their test. I explained the
+installation steps with more detail, improved the guide on capturing
+data from an interface, as well as added notes to help guide them
+through challenging parts of the guide.</p>
+</li>
+</ul>
+<p><strong>Lemonade Stand Database</strong> · Team project, CS 3430
+(Database)</p>
+<ul>
+<li>
+<p>I led a team in creating a database for a fictional company. I worked
+with peers in my class to deliver this final project.</p>
+</li>
+<li>
+<p>I designed the conceptual model as well as programming the database
+in mySQL.</p>
+</li>
+<li>
+<p>I worked with the team to delegate tasks and then check over what we
+each did. As well as making sure our work would come together
+effectively in the final report and presentation.</p>
+</li>
+</ul>
+<p><strong>Statistical Analysis in R</strong> · Course work, STT
+3850</p>
+<ul>
+<li>
+<p>Performed chi-square tests, permutation tests, and bootstrap
+confidence intervals in R to decide whether patterns in data were real
+or due to chance.</p>
+</li>
+</ul>
+<p><strong>Work and Certification</strong></p>
+<p><strong>Grounds Keeper</strong></p>
+<ul>
+<li>
+<p>I earned my CPO certificate (Certified Pool Operator) while working
+as a grounds keeper and maintained the apartment complex’s pool.</p>
+</li>
+<li>
+<p>I diagnosed an issue with the pump which caused a chlorine balancing
+issue. Helped remove an algae outbreak. I also made sure we were
+following the right protocols for pool maintenance.</p>
+</li>
+<li>
+<p>I cleaned and maintained the apartment grounds and common areas,
+including leaf blowing, trash collection, and cleaning buildings and the
+leasing office.</p>
+</li>
+</ul>
+<p><strong>Relevant Coursework</strong></p>
+<p>Data Structures and Algorithms(Java), Computer Systems (LC-3, Linux),
+Database Systems, Statistics, Calculus II, Computer Science 1 and 2
+(Java), Discrete Mathematics, Theoretical Computer Science, Managing
+Network Security</p>
+<h3><strong>2. Professional
+Application Message</strong></h3>
+<p><strong>Subject:</strong> Application: Cyber Security Internship
+Program, Summer 2027</p>
+<p>Dear Capital One Recruiting Team,</p>
+<p>I am a Computer Science major with a minor in Cybersecurity at
+Appalachian State University. I’m apply for the Capital One
+CyberSecurity Internship Program for this summer. I would really love
+the opportunity to work for Capital One in this internship for the
+summer because of all the areas this internship covers. Including
+network defense, data analysis and cloud security. Capital One’s
+security infrastructure is especially interesting to me because of my
+goal to become a cloud security specialist in finance, and being able to
+learn working with Capital One’s security infrastructure would help me
+accomplish this goal.</p>
+<p>Two experiences show how I work. This fall I wrote a beginner's guide
+to capturing HTTP and HTTPS traffic in Wireshark, then tested it with
+someone who had never used the tool. Watching them get stuck on choosing
+a network interface and starting a capture showed me what my
+instructions assumed, and I rebuilt those sections around what I saw. In
+my database course, I led a team that designed and built a normalized
+SQL database with triggers that enforce rules automatically, which is
+close to the data and automation work your posting describes.</p>
+<p>I have also earned a Certified Pool Operated (CPO) certification.
+Although this doesn’t have a lot to do with cloud security for Capital
+One, it did teach me about following protocol which is an extremely
+important aspect of network security. I have always been a rule
+follower. I always ask lots of questions as well. Doing things the right
+way has always mattered to me. With my CPO I maintained a pool, testing
+it daily and monitoring its chemical balance and making sure we were
+following protocol.</p>
+<p>My resume is attached. I would love the chance to talk about how I
+might be able to contribute to your cyber team this summer. Thank you
+for your time and consideration.</p>
+<p>Sincerely,</p>
+<p>Samuel Oates · Appalachian State
+University, Graduating December 2027</p>
+<h3><strong>3. Technical Project
+Spotlight</strong></h3>
+<h4><strong>Project Name</strong></h4>
+<p>HTTP vs. HTTPS with Wireshark: A Beginner's Guide</p>
+<h4><strong>Project Overview</strong></h4>
+<p>This is a core guide that is very important for cybersecurity
+students as wire shark is one of the most used resources for
+cybersecurity. In the guide I show how to capture traffic in Wireshark
+and show how HTTP differs from HTTPS traffic. I wanted to show beginners
+how encryption works and what is and isn’t encrypted when you use a
+HTTPS or HTTP website. There is no prior knowledge needed for this guide
+except basic computer skills.</p>
+<h4><strong>Your Role</strong></h4>
+<p>This was an individual project. I wrote the guide, captured and
+analyzed the traffic, ran the usability test, and made any revisions
+that were needed in the guide.</p>
+<h4><strong>Tools / Technologies</strong></h4>
+<p>Wireshark Windows,</p>
+<p><strong>Key Contributions</strong></p>
+<ul>
+<li>
+<p>Captured HTTP and HTTPS sessions on my computer and showed what each
+exposes: the HTTP packets show the Host and User-Agent lines in
+plaintext, whereas a TLS Client Hello only reveals the site name,
+followed by encrypted application data.</p>
+</li>
+<li>
+<p>I ran a usability test with a peer who had never used Wireshark. They
+finished, but only after I explained what a network interface is, where
+to find one, and how to start a capture.</p>
+</li>
+<li>
+<p>I then revised the guide around the peer’s feedback and confusion: an
+annotated screenshot of the interface list, a screen-by-screen install
+table, and a final section with two ways to verify whether the network
+capture was successful.</p>
+</li>
+<li>
+<p>I fixed technical errors for example a mistyped filter in the
+verification step.</p>
+</li>
+</ul>
+<h4><strong>Result</strong></h4>
+<p>The final guide explains how to install Wireshark and saving a
+capture file the user then can check whether the capture file has the
+correct information. Every problem that was experienced during the peer
+review has been revised. So now any beginner can use the guide and can
+download and use Wireshark appropriately without someone being there in
+person helping them.</p>
+<p><strong>Professional Relevance</strong></p>
+<p>Capital One’s internship covers network monitoring and defense,
+understanding encryption and strong communication skills. This project
+shows I understand all three. I am able to monitor networks, I
+understand encryption and I can communicate how to do these tasks as
+well as understanding them.</p>
+<h3><strong>4. Technical Job-Talk
+Response</strong></h3>
+<p><strong>Prompt:</strong> Tell me about a technical project you worked
+on or a technical problem you helped solve.</p>
+<p><strong>Problem / Context.</strong> This past year, I helped develop
+a database for a fictional company for my Database course. I was a part
+of a team that built a complete and finished product for the fictional
+company. The company we were designing the database for was called Lemon
+Stan. The company operated advanced lemonade stands around the country.
+Lemon Stan needed a database to track inventory, shipments, payroll and
+more. The logistics of running the company became overwhelming so we
+made a proposal to them, showing them how we could solve their problem
+and make their business more efficient.</p>
+<p><strong>Role.</strong></p>
+<p>My role in the team comprised of leading the direction of the project
+as well as contributing to designing and implementing the database. I
+delegated tasks and work and made sure we had what we needed for the
+project in a timely manner.</p>
+<p><strong>Action.</strong> I wrote the proposal we made for Lemon Stan.
+I also designed the conceptual model for the data as well as programming
+the database. As the team lead I decided to delegate different parts of
+the project to different people and then have use check over our work to
+make sure it was done to the highest of standards. So although I
+programmed the database and created the conceptual model the other
+members of our task force went over and corrected my mistakes. I did the
+same for the other tasks completed by the members of the team.</p>
+<p>The conceptual model was the part I cared most about getting right,
+because every table, key, and rule came out of it. I worked out how
+stands, inventory, employees, and sales relate to each other. When I
+created the database, I used primary and foreign keys so that, for
+example, a sale couldn't point to a stand that didn't exist.</p>
+<p><strong>Result.</strong> Our final result was a completed database as
+well as a written report. We also made a presentation to discuss with
+our client the steps we chose to create the database and the why behind
+it.</p>
+<p><strong>Reflection.</strong> I enjoyed working with a team and I was
+happy to be able to lead the team. I realized what it takes to be a
+leader and make sure a team can execute a project smoothly and
+successfully. As well as working in mySQL and using SQL to code a
+database. It brought all of my skills and knowledge together for a final
+project. It helped me see how building a database comes together, from
+conception to final result. If I were to go back and fix one thing, I
+think I would make sure we finished steps earlier. I felt like we waited
+to long to put things together or verify everything was in working
+order.</p>
+</div>
 </div>
 </section>
 
@@ -951,18 +975,16 @@ dependable tool.</p>
 <div class="wrap">
 <h1 id="ref-h">Final Reflection</h1>
 <p class="lede">How I developed as a technical communicator this semester</p>
-<div class="todo"><strong class="flag">Write in your own words: about 650 to 750 words, an argument about your growth, not a recap</strong>
-<ul>
-<li><b>Claim (first paragraph):</b> at the start of the semester you thought technical writing meant explaining a topic correctly. Now you think it means designing for what a real person does with the document, and the only way to know is to test it.</li>
-<li><b>Evidence 1, procedures:</b> in the Wireshark test the beginner got stuck on the tool before reaching the security concept. Everything you had to say out loud became part of the guide.</li>
-<li><b>Evidence 2, users:</b> in the SPOT study riders left the app for other map apps, and a closed stop showed no warning. Trust and missing information mattered more than appearance.</li>
-<li><b>Evidence 3, audience:</b> the white paper made you write for a CISO's decision; Project 4 made you translate class work for a recruiter. Same skills, different reader.</li>
-<li><b>Revision:</b> how it changed from fixing sentences to watching someone use the document and rebuilding the parts that failed.</li>
-<li><b>Collaboration:</b> the SPOT team, splitting observation and writing. Optionally the database team you led.</li>
-<li><b>Still improving:</b> one honest weakness, for example long, dense paragraphs (the white paper) or testing too late.</li>
-<li><b>Transfer:</b> incident reports, security findings, code documentation, explaining risk to non-technical people in an internship.</li>
-<li><b>Best example of growth:</b> name the project (likely Project 2) and say why in one or two sentences.</li>
-</ul></div>
+<div class="prose">
+<p>At the beginning of the semester, I wasn't really sure what technical writing was, or why a computer science major would require a writing course geared toward computer science students. Now I understand the importance of writing in the context of computer science.</p>
+<p>First, I realized how important it is to communicate technical skills. Eventually, in the workforce, I will teach others how to do certain things or write reports on certain protocols. Writing the Wireshark guide for a beginner taught me how to write a guide. I didn't realize how hard it is to write for a beginner until that project. I learned how to write clear steps and explain concepts to someone who may have never heard of them.</p>
+<p>In the white paper I wrote for CISOs, I realized how important it is to research and understand a topic, and writing a white paper is a great way to understand a topic more deeply. For example, if I were a CISO at a company, it would be very useful to know how to write a white paper for the company I work for, as well as for other companies. A white paper also shows my understanding of a topic, which may increase my job opportunities.</p>
+<p>I also learned what revision really means. Before this class, revising meant fixing typos. When my peer tested my Wireshark guide, they didn't know what a network interface was, couldn't find the list of interfaces, and didn't know how to start a capture. I had to explain all of it out loud. None of that felt confusing to me because I already knew the tool, so I never would have caught it by rereading my own draft. Now I think of revision as watching someone use what I wrote and fixing the places where they get stuck.</p>
+<p>The SPOT usability study showed me the same thing from another angle. Riders trying to plan a trip with SPOT ended up leaving the app for other map apps, and a closed stop showed no warning. The app worked, but people didn't trust it to get them where they needed to go. That changed how I think about design: it doesn't matter if something is technically correct if the user can't use it or doesn't trust it.</p>
+<p>Collaboration is the area where I learned the most by comparison. On the SPOT project, I contributed very little, and my teammates carried the study and the report. In my database course, I led a team that built a database for a fictional lemonade stand company. I wrote the proposal, designed the conceptual model, and split up the work. Being on both sides showed me that a team only works when everyone takes ownership of their part, and that I need to bring the same effort to every group I'm in, not just the ones I lead.</p>
+<p>The project that best represents my growth is the Wireshark guide, because it's the one where testing actually changed my writing. These skills will carry into my career. Whether I'm writing a penetration test report, documenting a security incident, or applying for internships like Capital One's, the people reading my work need to understand it and act on it. This class taught me to write for them, not for myself.</p>
+<p>One area I could improve is waiting until the last minute to do projects. I let things get ahead of me, and this always hurts me in the end. I could also organize my papers better, with clearer headings, so they read more simply. Next semester, I want to start projects earlier so I have time to test and revise them the way I did with the Wireshark guide.</p>
+</div>
 </div>
 </section>
 </main>
